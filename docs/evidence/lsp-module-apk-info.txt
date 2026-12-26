@@ -1,0 +1,44 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=BiliRoamingX-LocalPatch, O=LocalTest, C=CN
+Signer #1 certificate SHA-256 digest: c18e2629056613af358a52df20ff279860e089f8a1cce3aebfbeb1e52ee61f5d
+Signer #1 certificate SHA-1 digest: 5757e95516b63ac14698ca5b07b2378a20e307f3
+Signer #1 certificate MD5 digest: 82baa8f9a1d96d5e54c5cb4ecc3fe4da
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 551c78cc78b5743d9052fd96ea33190e9b87deb4ed0729dd88ec81220ade9971
+Signer #1 public key SHA-1 digest: 46599a06883f7a3d532f1be33a765f8873f904c5
+Signer #1 public key MD5 digest: 9c8103da2263f29791f9c5384531b738
+[SHA-256]
+0AB93583428F32B3501100DD04CD27BCA74A5AEB247DD3FD54805BEE271ED93B
+[zipalign]
+zipalign exit=0
+[badging]
+package: name='io.github.biliunlock' versionCode='1' versionName='1.0.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+minSdkVersion:'24'
+targetSdkVersion:'35'
+application-label:'漫游X本地解锁'
+[DEX sha256] 771B8EF9CD75F36BE7793846B59585D55CDEE1ABF0012FFA37F24147AD8F9E8B
+magic               : 'dex\n037\0'
+file_size           : 17540
+class_defs_size     : 13
+class_defs_off      : 3604 (0x000e14)
+Class descriptor  : 'Lio/github/biliunlock/BiliUnlockModule$1;'
+Class descriptor  : 'Lio/github/biliunlock/BiliUnlockModule$2;'
+Class descriptor  : 'Lio/github/biliunlock/BiliUnlockModule$3;'
+Class descriptor  : 'Lio/github/biliunlock/BiliUnlockModule$4;'
+Class descriptor  : 'Lio/github/biliunlock/BiliUnlockModule$5;'
+Class descriptor  : 'Lio/github/biliunlock/BiliUnlockModule$6;'
+Class descriptor  : 'Lio/github/biliunlock/BiliUnlockModule$7;'
+Class descriptor  : 'Lio/github/biliunlock/BiliUnlockModule;'
+Class descriptor  : 'Lio/github/biliunlock/MainActivity;'
+Class descriptor  : 'Lio/github/biliunlock/R$array;'
+Class descriptor  : 'Lio/github/biliunlock/R$mipmap;'
+Class descriptor  : 'Lio/github/biliunlock/R$string;'
+Class descriptor  : 'Lio/github/biliunlock/R;'

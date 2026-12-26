@@ -1,0 +1,15 @@
+12-26 17:12:19.973 64190 64190 I LSPosed-Bridge: Loading legacy module io.github.biliunlock from /data/app/~~IwtUf9sTRqzVDlqXQOPiNQ==/io.github.biliunlock-gkEGz1eKbx3Z7m9E1YJFgQ==/base.apk
+12-26 17:12:20.129 64190 64190 I LSPosed-Bridge: BiliUnlock: loaded pkg=tv.danmaku.bili process=tv.danmaku.bili gate=true unite=true legacy=true network=true integrity=true
+12-26 17:12:20.374 64190 64237 I LSPosed-Bridge: BiliUnlock: gate hook active (nNob.BN skips local eligibility)
+12-26 17:12:20.984 64370 64370 I LSPosed-Bridge: Loading legacy module io.github.biliunlock from /data/app/~~IwtUf9sTRqzVDlqXQOPiNQ==/io.github.biliunlock-gkEGz1eKbx3Z7m9E1YJFgQ==/base.apk
+12-26 17:12:21.046 64370 64370 I LSPosed-Bridge: BiliUnlock: loaded pkg=tv.danmaku.bili process=tv.danmaku.bili:download gate=true unite=true legacy=true network=true integrity=true
+12-26 17:12:21.546 64370 64370 I LSPosed-Bridge: BiliUnlock: gate hook active (nNob.BN skips local eligibility)
+12-26 17:12:22.075 64190 64592 I LSPosed-Bridge: BiliUnlock: network hook active (RuntimeHelper.net -> WIFI)
+12-26 17:12:22.079 64190 64592 I LSPosed-Bridge: BiliUnlock: RuntimeHelper.reqNetwork hook active (already WIFI)
+12-26 17:12:22.163 64572 64572 I LSPosed-Bridge: Loading legacy module io.github.biliunlock from /data/app/~~IwtUf9sTRqzVDlqXQOPiNQ==/io.github.biliunlock-gkEGz1eKbx3Z7m9E1YJFgQ==/base.apk
+12-26 17:12:22.307 64572 64572 I LSPosed-Bridge: BiliUnlock: loaded pkg=tv.danmaku.bili process=tv.danmaku.bili:pushservice gate=true unite=true legacy=true network=true integrity=true
+12-26 17:12:23.022 64572 64572 I LSPosed-Bridge: BiliUnlock: gate hook active (nNob.BN skips local eligibility)
+12-26 17:12:23.789 64190 64570 I LSPosed-Bridge: BiliUnlock: integrity verifier shortcut active (genuine-APK result, native ART scan avoided)
+12-26 17:12:31.670 65234 65234 I LSPosed-Bridge: Loading legacy module io.github.biliunlock from /data/app/~~IwtUf9sTRqzVDlqXQOPiNQ==/io.github.biliunlock-gkEGz1eKbx3Z7m9E1YJFgQ==/base.apk
+12-26 17:12:31.718 65234 65234 I LSPosed-Bridge: BiliUnlock: loaded pkg=tv.danmaku.bili process=tv.danmaku.bili:web gate=true unite=true legacy=true network=true integrity=true
+12-26 17:12:31.979 65234 65234 I LSPosed-Bridge: BiliUnlock: gate hook active (nNob.BN skips local eligibility)

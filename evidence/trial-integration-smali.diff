@@ -1,0 +1,64 @@
+--- orig/kofua/nNob.smali
++++ patched/kofua/nNob.smali
+@@ -276,5 +276,5 @@
+     move-result v0
+ 
+-    if-nez v0, :cond_1
++    goto :cond_1
+ 
+     :goto_0
+--- orig/kofua/UuI.smali
++++ patched/kofua/UuI.smali
+@@ -178,4 +178,6 @@
+ 
+     invoke-virtual {p0}, Lcom/bapis/bilibili/playershared/VideoVod;->getDownload()I
++
++    invoke-static {p1}, Lkofua/TrialQuality;->markNeedTrialUnite(Lcom/bapis/bilibili/app/playerunite/v1/PlayViewUniteReq;)V
+ 
+     const/4 p0, 0x0
+@@ -3260,4 +3262,6 @@
+     if-nez v0, :cond_72
+ 
++    invoke-static/range {v17 .. v17}, Lkofua/TrialQuality;->makeVipFreeUnite(Lcom/bapis/bilibili/app/playerunite/v1/PlayViewUniteReply;)V
++
+     invoke-virtual/range {v17 .. v17}, Lcom/bapis/bilibili/app/playerunite/v1/PlayViewUniteReply;->getPlayArc()Lcom/bapis/bilibili/playershared/PlayArc;
+ 
+--- orig/kofua/Aob.smali
++++ patched/kofua/Aob.smali
+@@ -90,4 +90,9 @@
+     move-result p0
+ 
++    if-nez p0, :tq_old_skip
++
++    invoke-static {p3}, Lkofua/TrialQuality;->makeVipFreeOld(Lcom/bapis/bilibili/app/playurl/v1/PlayViewReply;)V
++
++    :tq_old_skip
+     if-nez p0, :cond_0
+ 
+--- orig/kofua/HG.smali
++++ patched/kofua/HG.smali
+@@ -565,4 +565,6 @@
+ 
+     move-result-object v6
++
++    invoke-static {v0}, Lkofua/TrialQuality;->forceWifiIfTrial(Lcom/bapis/bilibili/metadata/network/Network;)V
+ 
+     invoke-virtual {v0}, Lcom/bapis/bilibili/metadata/network/Network;->toByteArray()[B
+--- orig/kofua/OIi.smali
++++ patched/kofua/OIi.smali
+@@ -1548,5 +1548,5 @@
+     invoke-static {v6, v7}, Lkofua/dfA;->kycb(Ljava/lang/Object;Ljava/lang/Object;)Z
+ 
+-    move-result v6
++    const/4 v6, 0x0
+ 
+     if-nez v6, :cond_33
+--- orig/app/revanced/bilibili/settings/fragments/CustomizePlayerFragment.smali
++++ patched/app/revanced/bilibili/settings/fragments/CustomizePlayerFragment.smali
+@@ -106,4 +106,6 @@
+     if-eqz p1, :cond_4
+ 
++    const/4 p2, 0x1
++
+     invoke-virtual {p1, p2}, Landroidx/preference/Preference;->setVisible(Z)V
+ 

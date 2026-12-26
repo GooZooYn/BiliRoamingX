@@ -1,0 +1,123 @@
+{
+  "tag": "trial-integration-selftest-1",
+  "steps": [
+    "TrialQuality class loaded from classes41.dex",
+    "pref original=false",
+    "reqOff built",
+    "reqOff helper called",
+    "off req checked",
+    "repOff built",
+    "off unite checked",
+    "on req download0 checked",
+    "on req download1 checked",
+    "on unite checked",
+    "unite toByteArray called",
+    "old playurl checked",
+    "network header helper checked",
+    "restored original pref"
+  ],
+  "checks": {
+    "off_isEnabled_false": true,
+    "off_isEnabled_false_detail": "false",
+    "off_req_not_flagged": true,
+    "off_req_not_flagged_detail": "false",
+    "off_reply_unchanged": true,
+    "on_isEnabled_true": true,
+    "on_isEnabled_true_detail": "true",
+    "on_req_download0_flagged": true,
+    "on_req_download0_flagged_detail": "true",
+    "on_req_download1_not_flagged": true,
+    "on_req_download1_not_flagged_detail": "false",
+    "on_reply_trialInfo_cleared": true,
+    "on_reply_trialInfo_cleared_detail": false,
+    "on_reply_dash_needVip_false": true,
+    "on_reply_dash_needVip_false_detail": false,
+    "on_reply_dash_vipFree_true": true,
+    "on_reply_dash_vipFree_true_detail": true,
+    "on_reply_quality_preserved": true,
+    "on_reply_quality_preserved_detail": 80,
+    "on_reply_nonDash_untouched": true,
+    "on_reply_nonDash_untouched_detail": false,
+    "off_old_unchanged": true,
+    "on_old_needVip_false": true,
+    "on_old_needVip_false_detail": false,
+    "on_old_vipFree_true": true,
+    "on_old_vipFree_true_detail": true,
+    "on_network_type_WIFI": true,
+    "on_network_type_WIFI_detail": "WIFI",
+    "off_network_unchanged": true,
+    "off_network_unchanged_detail": "NT_UNKNOWN",
+    "gateoff_pref_true_readback": true,
+    "gateoff_pref_true_readback_detail": "true",
+    "restored_original_pref": true,
+    "restored_original_pref_detail": "false"
+  },
+  "errors": [],
+  "loaded_class": "kofua.TrialQuality",
+  "original_pref": "false",
+  "xEab_Xxo": "false",
+  "set_off_return": "false",
+  "unite_before_off": {
+    "hasQnTrialInfo": true,
+    "dash0_needVip": true,
+    "dash0_vipFree": false,
+    "dash0_quality": 80,
+    "nonDash_needVip": false,
+    "nonDash_vipFree": false,
+    "streamCount": 2
+  },
+  "unite_off": {
+    "hasQnTrialInfo": true,
+    "dash0_needVip": true,
+    "dash0_vipFree": false,
+    "dash0_quality": 80,
+    "nonDash_needVip": false,
+    "nonDash_vipFree": false,
+    "streamCount": 2
+  },
+  "set_on_return": "true",
+  "unite_before_on": {
+    "hasQnTrialInfo": true,
+    "dash0_needVip": true,
+    "dash0_vipFree": false,
+    "dash0_quality": 80,
+    "nonDash_needVip": false,
+    "nonDash_vipFree": false,
+    "streamCount": 2
+  },
+  "unite_on": {
+    "hasQnTrialInfo": false,
+    "dash0_needVip": false,
+    "dash0_vipFree": true,
+    "dash0_quality": 80,
+    "nonDash_needVip": false,
+    "nonDash_vipFree": false,
+    "streamCount": 2
+  },
+  "unite_on_serialized_bytes": "object",
+  "old_off": {
+    "needVip": true,
+    "vipFree": false,
+    "quality": 64
+  },
+  "old_before_on": {
+    "needVip": true,
+    "vipFree": false,
+    "quality": 64
+  },
+  "old_on": {
+    "needVip": false,
+    "vipFree": true,
+    "quality": 64
+  },
+  "network": {
+    "before": "NT_UNKNOWN",
+    "after_on": "WIFI",
+    "after_off": "NT_UNKNOWN"
+  },
+  "restored_pref": "false",
+  "ok": true,
+  "frida_messages": [],
+  "pid": 27157,
+  "attempt": 1
+}

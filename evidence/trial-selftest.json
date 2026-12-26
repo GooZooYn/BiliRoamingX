@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "steps": [
+    "classes ok",
+    "si ok",
+    "stream ok",
+    "vod ok",
+    "qt builder ok",
+    "qt ok",
+    "rep builder ok",
+    "rep ok",
+    "raw stream ok",
+    "synthetic pre-check skipped; checking observed getter/setter counters",
+    "reply counters checked",
+    "vv ok",
+    "req ok"
+  ],
+  "errors": [],
+  "reply_ok": true,
+  "request_ok": true,
+  "counters": {
+    "requestFlagSet": 1,
+    "requestGetVod": 1,
+    "uniteParsed": 1,
+    "uniteTrialInfoCleared": 1,
+    "uniteDashStreams": 1,
+    "uniteFlagged": 1,
+    "uniteChanged": 1,
+    "oldParsed": 0,
+    "oldAbCleared": 0,
+    "oldDashStreams": 0,
+    "oldFlagged": 0,
+    "oldChanged": 0
+  }
+}

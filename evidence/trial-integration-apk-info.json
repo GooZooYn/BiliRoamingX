@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-12-26T06:30:02+0800",
+  "original_apk": {
+    "sha256": "23f8d5cac3ebef163fceaf0f9b1d1773255a1a8288c10265c34bb892e30e0d78",
+    "size": 261810348,
+    "entries": 24803
+  },
+  "gateoff_apk": {
+    "sha256": "a8e474ca3265447633a709e0db0dd36b3b1d352cb3835a05f03cbf5dcee512eb",
+    "size": 261859500
+  },
+  "trial_apk": {
+    "file": "dist/Bili-v9.22.0-x1.28.7@bb_show-gateoff-trial.apk",
+    "sha256": "cf2c8b92aa7ff6912d08c91a2f6e6e9e3fda7fa4348ba4a9dd9b24a3bcdcdccc",
+    "size": 263756206,
+    "entries": 24807,
+    "same_crc_entries": 24802,
+    "changed": [
+      {
+        "name": "classes35.dex",
+        "reason": "reassembled+patched",
+        "orig_crc": 3602967337,
+        "new_crc": 117736974,
+        "orig_size": 9669820,
+        "new_size": 8983916
+      }
+    ],
+    "added": [
+      "classes41.dex",
+      "META-INF/LOCALTES.SF",
+      "META-INF/LOCALTES.RSA",
+      "META-INF/MANIFEST.MF"
+    ],
+    "removed": [],
+    "unexpected_non_dex_changes": [],
+    "classes40_index": 3914,
+    "classes41_index": 3915
+  },
+  "dex": {
+    "original_classes35": {
+      "path": "work/dex/classes35.dex",
+      "size": 9669820,
+      "magic": "dex\n037\\0",
+      "sha256": "fe36854c7f7e8aab9e8979c3257e385b7651510d07480b7158a44e79fa3ac8b1",
+      "adler_ok": true,
+      "sha1_ok": true,
+      "string_ids": 54808,
+      "type_ids": 23464,
+      "method_ids": 65492,
+      "class_defs": 12347
+    },
+    "trial_classes35": {
+      "path": "work/trial-integration/build/classes35.dex",
+      "size": 8983916,
+      "magic": "dex\n037\\0",
+      "sha256": "99233777bd069005b00fc4f92374a210801e51f56843d2a5863bbd35db370be7",
+      "adler_ok": true,
+      "sha1_ok": true,
+      "string_ids": 54813,
+      "type_ids": 23465,
+      "method_ids": 65496,
+      "class_defs": 12347,
+      "method_ids_delta_from_original": 4
+    },
+    "trial_classes41": {
+      "path": "work/trial-integration/build/classes41.dex",
+      "size": 2752,
+      "magic": "dex\n037\\0",
+      "sha256": "d6486b43e1e6b677a824bfffb6aeb4aab14a3a6500775065ce1507fbee7bfc2e",
+      "adler_ok": true,
+      "sha1_ok": true,
+      "string_ids": 54,
+      "type_ids": 23,
+      "method_ids": 31,
+      "class_defs": 1
+    },
+    "helper_ref_strings_in_trial_classes35": {
+      "Lkofua/TrialQuality;": 1,
+      "markNeedTrialUnite": 1,
+      "makeVipFreeUnite": 1,
+      "makeVipFreeOld": 1,
+      "forceWifiIfTrial": 1
+    }
+  },
+  "selftest": {
+    "tag": "trial-integration-selftest-1",
+    "steps": [
+      "TrialQuality class loaded from classes41.dex",
+      "pref original=false",
+      "reqOff built",
+      "reqOff helper called",
+      "off req checked",
+      "repOff built",
+      "off unite checked",
+      "on req download0 checked",
+      "on req download1 checked",
+      "on unite checked",
+      "unite toByteArray called",
+      "old playurl checked",
+      "network header helper checked",
+      "restored original pref"
+    ],
+    "checks": {
+      "off_isEnabled_false": true,
+      "off_isEnabled_false_detail": "false",
+      "off_req_not_flagged": true,
+      "off_req_not_flagged_detail": "false",
+      "off_reply_unchanged": true,
+      "on_isEnabled_true": true,
+      "on_isEnabled_true_detail": "true",
+      "on_req_download0_flagged": true,
+      "on_req_download0_flagged_detail": "true",
+      "on_req_download1_not_flagged": true,
+      "on_req_download1_not_flagged_detail": "false",
+      "on_reply_trialInfo_cleared": true,
+      "on_reply_trialInfo_cleared_detail": false,
+      "on_reply_dash_needVip_false": true,
+      "on_reply_dash_needVip_false_detail": false,
+      "on_reply_dash_vipFree_true": true,
+      "on_reply_dash_vipFree_true_detail": true,
+      "on_reply_quality_preserved": true,
+      "on_reply_quality_preserved_detail": 80,
+      "on_reply_nonDash_untouched": true,
+      "on_reply_nonDash_untouched_detail": false,
+      "off_old_unchanged": true,
+      "on_old_needVip_false": true,
+      "on_old_needVip_false_detail": false,
+      "on_old_vipFree_true": true,
+      "on_old_vipFree_true_detail": true,
+      "on_network_type_WIFI": true,
+      "on_network_type_WIFI_detail": "WIFI",
+      "off_network_unchanged": true,
+      "off_network_unchanged_detail": "NT_UNKNOWN",
+      "gateoff_pref_true_readback": true,
+      "gateoff_pref_true_readback_detail": "true",
+      "restored_original_pref": true,
+      "restored_original_pref_detail": "false"
+    },
+    "errors": [],
+    "loaded_class": "kofua.TrialQuality",
+    "original_pref": "false",
+    "xEab_Xxo": "false",
+    "set_off_return": "false",
+    "unite_before_off": {
+      "hasQnTrialInfo": true,
+      "dash0_needVip": true,
+      "dash0_vipFree": false,
+      "dash0_quality": 80,
+      "nonDash_needVip": false,
+      "nonDash_vipFree": false,
+      "streamCount": 2
+    },
+    "unite_off": {
+      "hasQnTrialInfo": true,
+      "dash0_needVip": true,
+      "dash0_vipFree": false,
+      "dash0_quality": 80,
+      "nonDash_needVip": false,
+      "nonDash_vipFree": false,
+      "streamCount": 2
+    },
+    "set_on_return": "true",
+    "unite_before_on": {
+      "hasQnTrialInfo": true,
+      "dash0_needVip": true,
+      "dash0_vipFree": false,
+      "dash0_quality": 80,
+      "nonDash_needVip": false,
+      "nonDash_vipFree": false,
+      "streamCount": 2
+    },
+    "unite_on": {
+      "hasQnTrialInfo": false,
+      "dash0_needVip": false,
+      "dash0_vipFree": true,
+      "dash0_quality": 80,
+      "nonDash_needVip": false,
+      "nonDash_vipFree": false,
+      "streamCount": 2
+    },
+    "unite_on_serialized_bytes": "object",
+    "old_off": {
+      "needVip": true,
+      "vipFree": false,
+      "quality": 64
+    },
+    "old_before_on": {
+      "needVip": true,
+      "vipFree": false,
+      "quality": 64
+    },
+    "old_on": {
+      "needVip": false,
+      "vipFree": true,
+      "quality": 64
+    },
+    "network": {
+      "before": "NT_UNKNOWN",
+      "after_on": "WIFI",
+      "after_off": "NT_UNKNOWN"
+    },
+    "restored_pref": "false",
+    "ok": true,
+    "frida_messages": [],
+    "pid": 27157,
+    "attempt": 1
+  },
+  "patch_files": [
+    "kofua/nNob.smali",
+    "kofua/UuI.smali",
+    "kofua/Aob.smali",
+    "kofua/HG.smali",
+    "kofua/OIi.smali",
+    "app/revanced/bilibili/settings/fragments/CustomizePlayerFragment.smali"
+  ],
+  "helper_source": "work/trial-integration/helper-smali/kofua/TrialQuality.smali"
+}

@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "errors": [],
+  "parentClass": "kofua.dnab",
+  "childClass": "kofua.dnab",
+  "parentNullField": "non-null",
+  "falseParent": {
+    "parentNNp": false,
+    "parentJAJ": false,
+    "childNNp": true,
+    "childJAJ": false,
+    "helper": false
+  },
+  "trueParent": {
+    "childVuDEqualsParent": true,
+    "childVuDNNp": true,
+    "childVuDDirectBN": false,
+    "parentNNp": true,
+    "parentJAJ": false,
+    "helperParentSelf": true,
+    "childNNp": true,
+    "helper": true,
+    "directParentBN": false,
+    "directChildBN": false
+  },
+  "defaultTrueParentTrue": {
+    "childNNp": false,
+    "childJAJ": true,
+    "helper": false
+  },
+  "defaultTrueParentFalse": {
+    "childNNp": false,
+    "childJAJ": true,
+    "helper": true
+  },
+  "nullParent": {
+    "childNNp": false,
+    "childJAJ": true,
+    "parentIsNull": true,
+    "helper": false
+  },
+  "_meta": {
+    "pid": 64190,
+    "messages": []
+  }
+}

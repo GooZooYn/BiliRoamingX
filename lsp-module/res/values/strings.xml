@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">漫游X本地解锁</string>
+    <string name="module_desc">独立 LSPosed 模块：为 BiliRoamingX 1.28.7 / B站 9.22.0 去除等级与大会员使用门控，并启用无限试用会员画质。模块本身不包含 B 站。</string>
+    <string-array name="xposed_scope">
+        <item>tv.danmaku.bili</item>
+    </string-array>
+</resources>

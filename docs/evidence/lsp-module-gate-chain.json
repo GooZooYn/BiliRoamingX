@@ -1,0 +1,210 @@
+{
+  "ok": true,
+  "errors": [],
+  "cases": [
+    {
+      "name": "d0_null_parent_uses_NNp_false",
+      "nodesRootToSelf": [
+        {
+          "jAJ": true,
+          "NNp": false
+        }
+      ],
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "d0_null_parent_uses_NNp_true",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": true
+        }
+      ],
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "d1_parent_false_blocks_child_NNp_true",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": false
+        },
+        {
+          "jAJ": false,
+          "NNp": true
+        }
+      ],
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "d1_parent_true_allows_child_NNp_true",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": true
+        },
+        {
+          "jAJ": false,
+          "NNp": true
+        }
+      ],
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "d1_parent_false_child_falls_back_default_true",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": false
+        },
+        {
+          "jAJ": true,
+          "NNp": false
+        }
+      ],
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "d2_A_false_B_default_true_C_NNp_false_expect_false",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": false
+        },
+        {
+          "jAJ": true,
+          "NNp": true
+        },
+        {
+          "jAJ": false,
+          "NNp": false
+        }
+      ],
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "d2_A_false_B_default_false_C_default_true_expect_true",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": false
+        },
+        {
+          "jAJ": false,
+          "NNp": true
+        },
+        {
+          "jAJ": true,
+          "NNp": false
+        }
+      ],
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "d2_A_true_B_NNp_false_C_default_true_expect_true",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": true
+        },
+        {
+          "jAJ": true,
+          "NNp": false
+        },
+        {
+          "jAJ": true,
+          "NNp": false
+        }
+      ],
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "d2_A_true_B_NNp_true_C_NNp_false_expect_false",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": true
+        },
+        {
+          "jAJ": false,
+          "NNp": true
+        },
+        {
+          "jAJ": false,
+          "NNp": false
+        }
+      ],
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "d3_A_false_B_default_true_C_NNp_true_D_NNp_false_expect_false",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": false
+        },
+        {
+          "jAJ": true,
+          "NNp": false
+        },
+        {
+          "jAJ": false,
+          "NNp": true
+        },
+        {
+          "jAJ": false,
+          "NNp": false
+        }
+      ],
+      "expected": false,
+      "actual": false,
+      "pass": true
+    },
+    {
+      "name": "d3_A_false_B_default_true_C_default_true_D_default_true_expect_true",
+      "nodesRootToSelf": [
+        {
+          "jAJ": false,
+          "NNp": false
+        },
+        {
+          "jAJ": true,
+          "NNp": false
+        },
+        {
+          "jAJ": true,
+          "NNp": false
+        },
+        {
+          "jAJ": true,
+          "NNp": false
+        }
+      ],
+      "expected": true,
+      "actual": true,
+      "pass": true
+    }
+  ],
+  "_meta": {
+    "pid": 64190,
+    "messages": []
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "timestamp": "2026-12-26T09:15:15.061Z",
+  "flags": {
+    "moduleClass": "io.github.biliunlock.BiliUnlockModule",
+    "gate": {
+      "ok": true,
+      "value": true
+    },
+    "request": {
+      "ok": true,
+      "value": false
+    },
+    "reply": {
+      "ok": true,
+      "value": false
+    },
+    "old": {
+      "ok": true,
+      "value": false
+    },
+    "net": {
+      "ok": true,
+      "value": true
+    },
+    "reqNet": {
+      "ok": true,
+      "value": true
+    },
+    "gateTotal": {
+      "ok": true,
+      "value": 12209
+    },
+    "gateActualTrue": {
+      "ok": true,
+      "value": 134
+    }
+  },
+  "gate": {
+    "ok": true,
+    "errors": [],
+    "descriptorClass": "kofua.dnab",
+    "originalNNp": false,
+    "defaultJAJ": false,
+    "xEabXxo": false,
+    "xEabBN": false,
+    "parentNull": true,
+    "hooked": true,
+    "readbackNNpTrue": true,
+    "helperComputedWhenTrue": true,
+    "fridaOriginalInvocationWhenTrue": false,
+    "readbackNNpFalse": false,
+    "helperComputedWhenFalse": false,
+    "restoredNNp": false,
+    "restoredJAJ": false
+  },
+  "network": {
+    "ok": true,
+    "errors": [],
+    "wifiValue": 1,
+    "runtimeHelperClass": "com.bilibili.lib.moss.utils.RuntimeHelper",
+    "runtimeNetReturn": 1,
+    "runtimeNetIsWifi": true,
+    "reqNetworkClass": "com.bapis.bilibili.metadata.network.Network",
+    "reqNetworkType": "WIFI",
+    "reqNetworkIsWifi": true,
+    "syntheticBefore": "NT_UNKNOWN",
+    "syntheticChanged": true,
+    "syntheticAfter": "WIFI",
+    "syntheticAfterIsWifi": true,
+    "syntheticSecondChanged": false
+  },
+  "request": {
+    "ok": true,
+    "errors": [],
+    "downloadBefore": 0,
+    "trialBefore": false,
+    "changed0": true,
+    "downloadAfter": 0,
+    "trialAfter": true,
+    "secondCallChanged": false,
+    "download1Before": 1,
+    "changedDownload1": false,
+    "download1TrialAfter": false
+  },
+  "reply": {
+    "ok": true,
+    "cases": {
+      "positiveBefore": {
+        "hasQnTrialInfo": true,
+        "vodQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": true,
+            "needVip": true,
+            "vipFree": false,
+            "quality": 80
+          }
+        ]
+      },
+      "positiveChanges": 3,
+      "positiveAfter": {
+        "hasQnTrialInfo": false,
+        "vodQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": true,
+            "needVip": false,
+            "vipFree": true,
+            "quality": 80
+          }
+        ]
+      },
+      "secondChanges": 0,
+      "needVipFalseChanges": 0,
+      "needVipFalseAfter": {
+        "hasQnTrialInfo": false,
+        "vodQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": true,
+            "needVip": false,
+            "vipFree": false,
+            "quality": 80
+          }
+        ]
+      },
+      "nonDashChanges": 0,
+      "nonDashAfter": {
+        "hasQnTrialInfo": false,
+        "vodQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": false,
+            "needVip": true,
+            "vipFree": false,
+            "quality": 80
+          }
+        ]
+      },
+      "nonDashNeedVipAfter": true,
+      "nonDashVipFreeAfter": false,
+      "onlyTrialClearChanges": 1,
+      "onlyTrialClearAfter": {
+        "hasQnTrialInfo": false,
+        "vodQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": true,
+            "needVip": false,
+            "vipFree": false,
+            "quality": 80
+          }
+        ]
+      }
+    },
+    "errors": []
+  },
+  "oldReply": {
+    "ok": true,
+    "cases": {
+      "positiveBefore": {
+        "videoQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": true,
+            "needVip": true,
+            "vipFree": false,
+            "quality": 80
+          }
+        ],
+        "hasAb": false
+      },
+      "positiveChanges": 3,
+      "positiveAfter": {
+        "videoQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": true,
+            "needVip": false,
+            "vipFree": true,
+            "quality": 80
+          }
+        ],
+        "hasAb": false
+      },
+      "needVipFalseChanges": 1,
+      "needVipFalseAfter": {
+        "videoQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": true,
+            "needVip": false,
+            "vipFree": false,
+            "quality": 80
+          }
+        ],
+        "hasAb": false
+      },
+      "nonDashChanges": 1,
+      "nonDashAfter": {
+        "videoQuality": 80,
+        "streamCount": 1,
+        "streams": [
+          {
+            "hasDashVideo": false,
+            "needVip": true,
+            "vipFree": false,
+            "quality": 80
+          }
+        ],
+        "hasAb": false
+      },
+      "nonDashNeedVipAfter": true,
+      "nonDashVipFreeAfter": false
+    },
+    "errors": []
+  },
+  "flagsAfter": {
+    "moduleClass": "io.github.biliunlock.BiliUnlockModule",
+    "gate": {
+      "ok": true,
+      "value": true
+    },
+    "request": {
+      "ok": true,
+      "value": false
+    },
+    "reply": {
+      "ok": true,
+      "value": false
+    },
+    "old": {
+      "ok": true,
+      "value": false
+    },
+    "net": {
+      "ok": true,
+      "value": true
+    },
+    "reqNet": {
+      "ok": true,
+      "value": true
+    },
+    "gateTotal": {
+      "ok": true,
+      "value": 12209
+    },
+    "gateActualTrue": {
+      "ok": true,
+      "value": 134
+    }
+  },
+  "_meta": {
+    "pid": 64190,
+    "messages": []
+  }
+}

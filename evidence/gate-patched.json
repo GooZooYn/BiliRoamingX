@@ -1,0 +1,2059 @@
+{
+  "bridge_available": true,
+  "androidVersion": "15",
+  "identity": {
+    "BN()": {
+      "ok": true,
+      "value": "false"
+    },
+    "Xxo()": {
+      "ok": true,
+      "value": "false"
+    },
+    "FWH()": {
+      "ok": true,
+      "value": "<null>"
+    },
+    "FWH_field_reflect": {
+      "ok": true,
+      "value": "false"
+    },
+    "NNP_field_reflect": {
+      "ok": true,
+      "value": "<null>"
+    },
+    "uckb()": {
+      "ok": true,
+      "value": "0"
+    },
+    "NNp()": {
+      "ok": true,
+      "value": ""
+    },
+    "AFdb(0)": {
+      "ok": true,
+      "value": "<null>"
+    }
+  },
+  "registered_native_methods": {
+    "kofua.rr": [
+      "public static native java.lang.String kofua.rr.a(int)",
+      "public static native java.lang.String kofua.rr.b(java.lang.String)",
+      "public static native void kofua.rr.c()",
+      "public static native void kofua.rr.d()"
+    ],
+    "kofua.lb": [
+      "public static native java.lang.String kofua.lb.a(java.lang.String)",
+      "public static native java.lang.String kofua.lb.ao(java.lang.String,int,int)",
+      "public static native javax.crypto.spec.IvParameterSpec kofua.lb.b(java.lang.String)",
+      "public static native com.bilibili.nativelibrary.SignedQuery kofua.lb.s(java.util.SortedMap)",
+      "public static native com.bilibili.nativelibrary.SignedQuery kofua.lb.so(java.util.SortedMap,int,int)",
+      "public static native com.bilibili.nativelibrary.SignedQuery kofua.lb.so(java.util.SortedMap,byte[])",
+      "public static native byte[] kofua.lb.st(byte[],java.util.SortedMap,java.lang.String)"
+    ],
+    "com.bilibili.nativelibrary.LibBili": [
+      "public static native void com.bilibili.nativelibrary.LibBili.d(long,com.bilibili.nativelibrary.Rt)",
+      "public static native byte[] com.bilibili.nativelibrary.LibBili.dp(boolean)",
+      "public static native int com.bilibili.nativelibrary.LibBili.getCpuCount()",
+      "public static native int com.bilibili.nativelibrary.LibBili.getCpuId()"
+    ]
+  },
+  "native_call_getCpuCount": {
+    "ok": true,
+    "value": "4"
+  },
+  "instance_count": 272,
+  "with_nondefault_actual": 1,
+  "nonboolean_defaults": [
+    {
+      "key": "text_fold_dyn_max_lines",
+      "actual": "4",
+      "def": "4",
+      "getter": "4",
+      "parentKey": null
+    },
+    {
+      "key": "text_fold_comment_max_lines",
+      "actual": "6",
+      "def": "6",
+      "getter": "6",
+      "parentKey": null
+    },
+    {
+      "key": "sb_vip_last_check",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "sb_backup_server",
+      "actual": "https://bsb.mugendaimewtype.com",
+      "def": "https://bsb.mugendaimewtype.com",
+      "getter": "https://bsb.mugendaimewtype.com",
+      "parentKey": null
+    },
+    {
+      "key": "sb_server",
+      "actual": "https://bsb.prts.cc",
+      "def": "https://bsb.prts.cc",
+      "getter": "https://bsb.prts.cc",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_unsubmitted_color",
+      "actual": "-1",
+      "def": "-1",
+      "getter": "-1",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_unsubmitted",
+      "actual": "skip",
+      "def": "skip",
+      "getter": "skip",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_nonmusic_color",
+      "actual": "-26368",
+      "def": "-26368",
+      "getter": "-26368",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_nonmusic",
+      "actual": "skip_manual",
+      "def": "skip_manual",
+      "getter": "skip_manual",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_filler_color",
+      "actual": "-9240321",
+      "def": "-9240321",
+      "getter": "-9240321",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_preview_color",
+      "actual": "-16740394",
+      "def": "-16740394",
+      "getter": "-16740394",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_outro_color",
+      "actual": "-16645395",
+      "def": "-16645395",
+      "getter": "-16645395",
+      "parentKey": null
+    }
+  ],
+  "instances": [
+    {
+      "key": "not_suicide",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_non_official_alert",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "purify_splash",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_avif",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "enable_av",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "custom_splash_logo",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "auto_receive_coupon",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "number_format",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "mini_program",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "purify_share",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "delay_download_modules",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "text_fold_dyn_max_lines",
+      "actual": "4",
+      "def": "4",
+      "getter": "4",
+      "parentKey": null
+    },
+    {
+      "key": "text_fold_comment_max_lines",
+      "actual": "6",
+      "def": "6",
+      "getter": "6",
+      "parentKey": null
+    },
+    {
+      "key": "disable_comm_skin",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "skin",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "custom_theme",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "teenagers_mode_dialog",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_vip_last_check",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "sb_backup_server",
+      "actual": "https://bsb.mugendaimewtype.com",
+      "def": "https://bsb.mugendaimewtype.com",
+      "getter": "https://bsb.mugendaimewtype.com",
+      "parentKey": null
+    },
+    {
+      "key": "sb_server",
+      "actual": "https://bsb.prts.cc",
+      "def": "https://bsb.prts.cc",
+      "getter": "https://bsb.prts.cc",
+      "parentKey": null
+    },
+    {
+      "key": "sb_error_toast",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_unsubmitted_color",
+      "actual": "-1",
+      "def": "-1",
+      "getter": "-1",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_unsubmitted",
+      "actual": "skip",
+      "def": "skip",
+      "getter": "skip",
+      "parentKey": null
+    },
+    {
+      "key": "music_notification",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_nonmusic_color",
+      "actual": "-26368",
+      "def": "-26368",
+      "getter": "-26368",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_nonmusic",
+      "actual": "skip_manual",
+      "def": "skip_manual",
+      "getter": "skip_manual",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_filler_color",
+      "actual": "-9240321",
+      "def": "-9240321",
+      "getter": "-9240321",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_preview_color",
+      "actual": "-16740394",
+      "def": "-16740394",
+      "getter": "-16740394",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_outro_color",
+      "actual": "-16645395",
+      "def": "-16645395",
+      "getter": "-16645395",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_intro_color",
+      "actual": "-16711681",
+      "def": "-16711681",
+      "getter": "-16711681",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_intro",
+      "actual": "skip_manual",
+      "def": "skip_manual",
+      "getter": "skip_manual",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_selfpromo_color",
+      "actual": "-256",
+      "def": "-256",
+      "getter": "-256",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_selfpromo",
+      "actual": "skip_manual",
+      "def": "skip_manual",
+      "getter": "skip_manual",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_sponsor_color",
+      "actual": "-16722944",
+      "def": "-16722944",
+      "getter": "-16722944",
+      "parentKey": null
+    },
+    {
+      "key": "sb_hide_listen_button",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_length_without_segments",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "sb_auto_skip_notice",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "fake_not_in_multi_window",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_bold",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "dynamic_force_old_tab",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_offset",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "sb_local_saved_segments",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "no_colorful_danmaku",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "filter_search_uid",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "filter_search_up_regex",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "filter_search_up",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "sb_min_segment_duration",
+      "actual": "0.0",
+      "def": "0.0",
+      "getter": "0.0",
+      "parentKey": null
+    },
+    {
+      "key": "filter_search_content_regex",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "default_playback_speed",
+      "actual": "0.0",
+      "def": "0.0",
+      "getter": "0.0",
+      "parentKey": null
+    },
+    {
+      "key": "filter_search_type",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "display_size",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "grpc_proxy_sea",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "purify_search_types",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "add_article_tab",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "fix_space",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_translate_server",
+      "actual": "microsoft",
+      "def": "microsoft",
+      "getter": "microsoft",
+      "parentKey": null
+    },
+    {
+      "key": "block_play_pause_ad",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "mini_danmaku",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "force_old_comments",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "remove_elec_button",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "pic_no_fold",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_fan_guide",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_stroke_color",
+      "actual": "FF000000",
+      "def": "FF000000",
+      "getter": "FF000000",
+      "parentKey": null
+    },
+    {
+      "key": "block_back",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "selected_playback_speed",
+      "actual": "0.0",
+      "def": "0.0",
+      "getter": "0.0",
+      "parentKey": null
+    },
+    {
+      "key": "check_comment",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_update",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "always_mini_play",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_rating",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "purify_search",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "comment_copy_enhance",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": "comment_copy"
+    },
+    {
+      "key": "block_comment_feedback",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "uid_copy_no_prefix",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_remove_bg",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_reason_regex_mode",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_op_search",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_highlight",
+      "actual": "skip_manual",
+      "def": "skip_manual",
+      "getter": "skip_manual",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_content_regex_mode",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_content",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_up_regex_mode",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_up",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "enable_doc_provider",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "trial_vip_quality",
+      "actual": "true",
+      "def": "false",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_only_at",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_stroke_width",
+      "actual": "4.0",
+      "def": "4.0",
+      "getter": "4.0",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_filler",
+      "actual": "seekbar_only",
+      "def": "seekbar_only",
+      "getter": "seekbar_only",
+      "parentKey": null
+    },
+    {
+      "key": "block_live_order",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_activity_label",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_dm_feedback",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_import_save",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_shadow",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_outro",
+      "actual": "skip_manual",
+      "def": "skip_manual",
+      "getter": "skip_manual",
+      "parentKey": null
+    },
+    {
+      "key": "remove_video_relate_only_av",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": "remove_video_relate_promote"
+    },
+    {
+      "key": "remember_lossless_setting",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "ignore_blacklist",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_rm_blocked",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_bangumi_page_ads",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "filter_apply_to_video",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_up_rcmd_ads",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_video_comment",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_interaction_color",
+      "actual": "-3407617",
+      "def": "-3407617",
+      "getter": "-3407617",
+      "parentKey": null
+    },
+    {
+      "key": "block_word_search",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_padding_color",
+      "actual": "-14540254",
+      "def": "-14540254",
+      "getter": "-14540254",
+      "parentKey": null
+    },
+    {
+      "key": "remove_video_cmd_dms",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_padding",
+      "actual": "skip",
+      "def": "skip",
+      "getter": "skip",
+      "parentKey": null
+    },
+    {
+      "key": "direct_owner_space",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_channel_regex_mode",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_story_full",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "remove_video_relate_nothing",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": "remove_video_relate_only_av"
+    },
+    {
+      "key": "replace_story_video",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_auto_float",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "default_max_qn",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "remove_live_mask",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "purify_live_popups",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_font_color2",
+      "actual": "FFFFFFFF",
+      "def": "FFFFFFFF",
+      "getter": "FFFFFFFF",
+      "parentKey": null
+    },
+    {
+      "key": "disable_live_room_double_click",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "forbid_switch_live_room",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_track_skip_count",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "filter_search_content",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "sb_private_uid",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "pegasus_cover_ratio",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "force_old_favorite",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_tips",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "add_podcast",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "switch_dark_dialog",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "showing_drawer_items",
+      "actual": "[_all]",
+      "def": "[_all]",
+      "getter": "[_all]",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_up_level",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "sb_create_new_segment",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "remove_vip_section",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "purify_drawer_reddot",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "ai_video_filter_business_prompt",
+      "actual": "请保守过滤当前视频列表中明显不值得推荐的内容：\n1. 明显的广告、导流、带货或伪装成普通内容的营销视频；\n2. 明显依赖夸张标题、恶意引战、虚假承诺或严重误导来吸引点击的视频；\n3. 有充分证据表明是未经加工的搬运、重复投稿、批量灌水或极低质量拼接的视频。\n\n播放量、UP 主、分区、推荐理由等只能作为辅助证据，不能仅凭播放量低、新 UP 主或单个模糊词语过滤。讽刺、评测、新闻讨论或正常提及品牌不等于广告。信息不足、有歧义或不能明确命中以上条件时必须保留。",
+      "def": "请保守过滤当前视频列表中明显不值得推荐的内容：\n1. 明显的广告、导流、带货或伪装成普通内容的营销视频；\n2. 明显依赖夸张标题、恶意引战、虚假承诺或严重误导来吸引点击的视频；\n3. 有充分证据表明是未经加工的搬运、重复投稿、批量灌水或极低质量拼接的视频。\n\n播放量、UP 主、分区、推荐理由等只能作为辅助证据，不能仅凭播放量低、新 UP 主或单个模糊词语过滤。讽刺、评测、新闻讨论或正常提及品牌不等于广告。信息不足、有歧义或不能明确命中以上条件时必须保留。",
+      "getter": "请保守过滤当前视频列表中明显不值得推荐的内容：\n1. 明显的广告、导流、带货或伪装成普通内容的营销视频；\n2. 明显依赖夸张标题、恶意引战、虚假承诺或严重误导来吸引点击的视频；\n3. 有充分证据表明是未经加工的搬运、重复投稿、批量灌水或极低质量拼接的视频。\n\n播放量、UP 主、分区、推荐理由等只能作为辅助证据，不能仅凭播放量低、新 UP 主或单个模糊词语过滤。讽刺、评测、新闻讨论或正常提及品牌不等于广告。信息不足、有歧义或不能明确命中以上条件时必须保留。",
+      "parentKey": null
+    },
+    {
+      "key": "full_screen_quality_mobile",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "drawer_style_value",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_keyword_upname",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "block_follow_button",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "dynamic_content_regex_mode",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "customize_space",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_video_rm_up",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_hot_patch",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_show_vote_button",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": "sb_enabled"
+    },
+    {
+      "key": "release_audio_focus",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_keyword_content",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_interaction",
+      "actual": "skip_manual",
+      "def": "skip_manual",
+      "getter": "skip_manual",
+      "parentKey": null
+    },
+    {
+      "key": "remove_video_popups",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_all_rm_up",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "half_screen_quality",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_all_rm_topic",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "add_korea",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "purify_campus",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "purify_city",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_large_canvas_exponent",
+      "actual": "0.6",
+      "def": "0.6",
+      "getter": "0.6",
+      "parentKey": null
+    },
+    {
+      "key": "sb_hide_skip_button",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "force_tablet_mode",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "time_airborne",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "filter_story",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "prefer_bottom_tab",
+      "actual": "home",
+      "def": "home",
+      "getter": "home",
+      "parentKey": null
+    },
+    {
+      "key": "purify_game",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "old_fav",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_main_page_story",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_keyword_topic",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "add_movie",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_top_activity",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_auto_refresh",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "hide_low_play_count_recommend_limit",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "show_sex",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_activity_tab",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "allow_mini_play",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "ai_video_filter_enabled",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "dynamic_no_up_recall",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "full_screen_quality",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "drawer",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "full_splash",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_apply_to_story",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_keywords_channel",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_apply_to_relate",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "skin_json",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": "skin"
+    },
+    {
+      "key": "home_filter_up_regex_mode",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "customize_home_tab",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "block_recommend_guidance",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "live_no_block",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "bg_playing_enabled",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "comment_copy",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_keywords_uid",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_sponsor",
+      "actual": "skip_once",
+      "def": "skip_once",
+      "getter": "skip_once",
+      "parentKey": null
+    },
+    {
+      "key": "debug",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_keywords_title",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "auto_like",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "show_hint_new",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_rm_up_reservation",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_popular_topic_list",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "hide_long_duration_story_limit",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "sb_new_segment_hint",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "custom_subtitle",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "biliroaming_custom_color",
+      "actual": "-1",
+      "def": "-1",
+      "getter": "-1",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_keywords_up",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "prefer_lossless",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_rm_ad_link",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_popular_top_entrance",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_create_new_segment_step",
+      "actual": "150",
+      "def": "150",
+      "getter": "150",
+      "parentKey": null
+    },
+    {
+      "key": "customize_home_recommend",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "hide_short_duration_story_limit",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_keyword_uid",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "add_bangumi",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "hide_long_duration_recommend_limit",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_preview",
+      "actual": "skip_manual",
+      "def": "skip_manual",
+      "getter": "skip_manual",
+      "parentKey": null
+    },
+    {
+      "key": "unlock_gif",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "hide_short_duration_recommend_limit",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "showing_bottom_items",
+      "actual": "[_all]",
+      "def": "[_all]",
+      "getter": "[_all]",
+      "parentKey": null
+    },
+    {
+      "key": "custom_update",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "mini_follow_full",
+      "actual": "true",
+      "def": "true",
+      "getter": "true",
+      "parentKey": null
+    },
+    {
+      "key": "mini_subtitle",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "clear_audio",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_popular_rcmd_up",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_uid",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_apply_to_popular",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_large_canvas",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_keywords_category",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "prefer_video_tab",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_coloros_transitions",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disable_auto_next_play",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "scale_to_switch_ratio",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_popular_live",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "long_press_playback_speed",
+      "actual": "0.0",
+      "def": "0.0",
+      "getter": "0.0",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_title_regex_mode",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "remove_video_screenshot_watermark",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "play_arc_conf",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "add_thai_animation",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": "main_func"
+    },
+    {
+      "key": "upos_host",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "dynamic_rm_cm",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "dynamic_rm_story",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "allow_download",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": "main_func"
+    },
+    {
+      "key": "save_comment_image",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "ai_provider_configs",
+      "actual": "{\"version\":1,\"selectedProviderId\":\"builtin:deepseek\",\"providers\":[{\"id\":\"builtin:deepseek\",\"kind\":\"deepseek\",\"name\":\"DeepSeek\",\"baseUrl\":\"https://api.deepseek.com\",\"apiKey\":\"\",\"model\":\"deepseek-v4-flash\",\"structuredOutputMode\":\"auto\"},{\"id\":\"builtin:openai\",\"kind\":\"openai\",\"name\":\"OpenAI\",\"baseUrl\":\"https://api.openai.com/v1\",\"apiKey\":\"\",\"model\":\"gpt-5-mini\",\"structuredOutputMode\":\"auto\"},{\"id\":\"builtin:gemini\",\"kind\":\"gemini\",\"name\":\"Gemini\",\"baseUrl\":\"https://generativelanguage.googleapis.com/v1beta/openai/\",\"apiKey\":\"\",\"model\":\"gemini-3.5-flash\",\"structuredOutputMode\":\"auto\"}]}",
+      "def": "{\"version\":1,\"selectedProviderId\":\"builtin:deepseek\",\"providers\":[{\"id\":\"builtin:deepseek\",\"kind\":\"deepseek\",\"name\":\"DeepSeek\",\"baseUrl\":\"https://api.deepseek.com\",\"apiKey\":\"\",\"model\":\"deepseek-v4-flash\",\"structuredOutputMode\":\"auto\"},{\"id\":\"builtin:openai\",\"kind\":\"openai\",\"name\":\"OpenAI\",\"baseUrl\":\"https://api.openai.com/v1\",\"apiKey\":\"\",\"model\":\"gpt-5-mini\",\"structuredOutputMode\":\"auto\"},{\"id\":\"builtin:gemini\",\"kind\":\"gemini\",\"name\":\"Gemini\",\"baseUrl\":\"https://generativelanguage.googleapis.com/v1beta/openai/\",\"apiKey\":\"\",\"model\":\"gemini-3.5-flash\",\"structuredOutputMode\":\"auto\"}]}",
+      "getter": "{\"version\":1,\"selectedProviderId\":\"builtin:deepseek\",\"providers\":[{\"id\":\"builtin:deepseek\",\"kind\":\"deepseek\",\"name\":\"DeepSeek\",\"baseUrl\":\"https://api.deepseek.com\",\"apiKey\":\"\",\"model\":\"deepseek-v4-flash\",\"structuredOutputMode\":\"auto\"},{\"id\":\"builtin:openai\",\"kind\":\"openai\",\"name\":\"OpenAI\",\"baseUrl\":\"https://api.openai.com/v1\",\"apiKey\":\"\",\"model\":\"gpt-5-mini\",\"structuredOutputMode\":\"auto\"},{\"id\":\"builtin:gemini\",\"kind\":\"gemini\",\"name\":\"Gemini\",\"baseUrl\":\"https://generativelanguage.googleapis.com/v1beta/openai/\",\"apiKey\":\"\",\"model\":\"gemini-3.5-flash\",\"structuredOutputMode\":\"auto\"}]}",
+      "parentKey": null
+    },
+    {
+      "key": "search_area_movie",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": "main_func"
+    },
+    {
+      "key": "custom_splash",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "search_area_bangumi",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": "main_func"
+    },
+    {
+      "key": "playback_speed_override",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "subtitle_font_scale",
+      "actual": "1.0",
+      "def": "1.0",
+      "getter": "1.0",
+      "parentKey": null
+    },
+    {
+      "key": "disable_segmented_section",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_goods",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "add_thai_movie",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": "main_func"
+    },
+    {
+      "key": "disable_player_long_press",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "ai_subtitle_translation_prompt",
+      "actual": "请结合视频主标题和分 P 或剧集标题理解语境，将英文字幕翻译为自然、简洁的简体中文。\n统一人名、术语和专有名词的译法，保留原意、语气与称谓，不要添加解释，也不要自行合并或拆分字幕。",
+      "def": "请结合视频主标题和分 P 或剧集标题理解语境，将英文字幕翻译为自然、简洁的简体中文。\n统一人名、术语和专有名词的译法，保留原意、语气与称谓，不要添加解释，也不要自行合并或拆分字幕。",
+      "getter": "请结合视频主标题和分 P 或剧集标题理解语境，将英文字幕翻译为自然、简洁的简体中文。\n统一人名、术语和专有名词的译法，保留原意、语气与称谓，不要添加解释，也不要自行合并或拆分字幕。",
+      "parentKey": null
+    },
+    {
+      "key": "hide_live_banner",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "remove_video_relate_promote",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "ai_video_filter_disclosure_accepted",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_enabled",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "block_home_recent_used",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "customize_dynamic_type",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "sb_disable_for_pgc",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "remove_video_relate_charge",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "disallow_collect_privacy_info",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_local_saved_time",
+      "actual": "0",
+      "def": "0",
+      "getter": "0",
+      "parentKey": null
+    },
+    {
+      "key": "auto_generate_subtitle",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_category_highlight_color",
+      "actual": "-3790808",
+      "def": "-3790808",
+      "getter": "-3790808",
+      "parentKey": null
+    },
+    {
+      "key": "home_filter_keywords_reason",
+      "actual": "[]",
+      "def": "[]",
+      "getter": "[]",
+      "parentKey": null
+    },
+    {
+      "key": "remove_live_watermark",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "grpc_proxy_tw",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "block_comment_guide",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "grpc_proxy_th",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "disable_p2p_upload",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "grpc_proxy_hk",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "show_hint",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "grpc_proxy_cn",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "main_func",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "skip_reward_ad",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "access_key_main",
+      "actual": "",
+      "def": "",
+      "getter": "",
+      "parentKey": null
+    },
+    {
+      "key": "disable_slide_left",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "sb_user_is_vip",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "auto_select_ai_subtitle",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "lossless_enabled",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    },
+    {
+      "key": "remember_playback_speed",
+      "actual": "false",
+      "def": "false",
+      "getter": "false",
+      "parentKey": null
+    }
+  ]
+}
