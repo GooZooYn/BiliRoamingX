@@ -65,3 +65,13 @@
 - 校验清单 dist/SHA256SUMS.txt。
 - 新报告与native证据入库；samples/work/reference等大文件与本地测试keystore不入库。
 - 本实验未达到“无限试用/全画质实际生效”的验收门，后续应沿RpcEngine/IGNET真实入口做字节级请求响应拦截，或回到已验证的LSPosed路线开发适配1.28.8的模块。
+## 8. 2026-12-27 补充动态复核（结论更新）
+
+本轮对稳定实验包做只读 Frida 入口追踪，修正了此前“实际播放不经过 mcO.XEv / oZt.Rxi”的判断：落地页点击普通推荐卡片后，mcO.XEv 确实收到 `PlayViewUnite`（437 字节），随后 oZt.kbb 收到非空 PlayViewUniteReq，oZt.Rxi 收到非空 PlayViewUniteReply、请求对象及空异常；调用栈为 oZt.Rxi ← Jzr.igr ← Rss.igr ← Ygl.run。因此后续工作应聚焦于修复真实非空消息上的改写与参数传递，而不是继续寻找另一个 RPC 入口。
+
+对照结果仍未通过验收：稳定归档包无 Frida 时只输出请求/回复空参日志；改为先校验再记日志、或让回复改写只依赖 reply 的助手后，仍只有 MARK_REQ_NULL/REPLY_NULL。重编 classes36 的诊断候选 trace-rxi6 清洁安装可启动，但真实播放出现 ResolveAndPlayPlayable 的 BusinessException（对 null 调 getClass），仅作失败实验，不作交付。新助手覆盖安装还观察到 libbiliroamingx.so +0x1b640 原生 SIGSEGV，卸载重装可消除部分实例，根因未明。
+
+- 只读动态摘录与结论边界：[dynamic-rxi-trace-20261227.md](../evidence/v925/dynamic-rxi-trace-20261227.md)
+- 原始 Frida 跟踪：[frida-rxi-trace-20261227.json](../evidence/v925/frida-rxi-trace-20261227.json)
+- 发行实验APK字节未变（SHA256 F1F674C0673EB5717D3E9A99CC6CB9266612CF6CAB57DABAA7DF65CD876CAA81）；设备已恢复安装该归档包。
+- 当前仍只能判为实验：没有 LIVE_* 业务改写日志或字段读回/抓包能证明请求实际发送时带有试用/画质掩码、回复实际给会员流去锁。无限试用、画质解锁与完整验收门仍未达成。
