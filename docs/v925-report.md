@@ -1,77 +1,104 @@
-# 哔哩漫游X x1.28.8 / 哔哩哔哩 9.25.0 直改实验报告
+# v9.25.0 / x1.28.8 本地解锁与画质试验报告
 
-## 1. 交付结论
+> 修订：R-04 兼容性修复后的研究构建；复验日期 2026-12-28（Asia/Shanghai）。  
+> 交付 APK：dist/Bili-v9.25.0-x1.28.8-unlock-research.apk（不进入 Git）。  
+> **结论：本地安装、启动与普通播放可用；真实 Unite 请求对象在桥接返回前被改写并读回；生产回复桥接对内存合成的受限消息通过测试。没有取得真实会员画质媒体，真实 HDR/4K、无限次试看或消除弹窗仍为 candidate，不是已恢复的成品承诺。**
 
-最终归档产物是 [dist/Bili-v9.25.0-x1.28.8-gateoff-quality.apk](../dist/Bili-v9.25.0-x1.28.8-gateoff-quality.apk)，260,929,069 bytes，SHA-256 `F1F674C0673EB5717D3E9A99CC6CB9266612CF6CAB57DABAA7DF65CD876CAA81`。它基于用户提供的闭源 1.28.8 APK，**没有替换成旧版或 LSPosed 模块**；重签证书为本机测试证书 CN=BiliRoamingX-LocalPatch。
+## 1. 任务、样本与最终产物
 
-**定位：可运行的实验构建，不是所有解锁功能均已验收的成品。** 已验证重签后的 native 签名自校验旁路让应用穿过原版 clean-exit(0) 退出点；最终版在全新安装和重启后的 MuMu Android 15 上正常显示匿名首页、打开并播放真实推荐视频、无 Java VerifyError 或应用自杀。资格谓词和 native 校验旁路已进包。协议侧的试用/画质改写助手虽已接入并被调用，但运行时日志显示真实调用进入助手时请求参数为空，且实际 PlayViewUnite 路径没有路由到被修改的 oZt 钩子，因此**不能宣称无限试用会员画质或全等级画质限制解除已生效**。最终包保留了 BiliRoamingX-Unlock 诊断日志，便于复核这一未完成项。
+目标是在本人提供的闭源宿主上移除“等级 4 且大会员”的本地使用条件，并研究恢复旧版试看画质改写。开源上游仅用于对照机制；最终研究对象是 Android 宿主 APK。
 
-## 2. 样本与基线
-
-- 用户提供样本：哔哩哔哩 9.25.0 versionCode 9250300，闭源 BiliRoamingX x1.28.8，tv.danmaku.bili；归档于 samples/（不进 Git）。
-- 原包：259,134,763 bytes，单机拷贝 SHA-256 E7D97E846194166B6F93D30695A7ABA895AA6B44FCC4C3BB2F9CA9D0F6FD7F40；原签证书 SHA-256 4ac19c0edb79427fa4f31b71dc32f362336e6f5e56b1fdfcde639b30176a7f08。
-- 模拟器：MuMu 127.0.0.1:16384，Android 15 x86_64，root；应用未登录任何账号，界面显示“登录”。
-
-## 3. 根因：重签后 native 自校验导致 clean exit(0)
-
-证据详见 [V925 native findings](v925-native-findings.md)。
-
-1. 纯重编译无语义 DEX、仅换测试签名的原样DEX对照包，以及带业务补丁候选，均在通过隐私同意后数秒被 Zygote 记为 exited cleanly(0)；原签原包同机同流程持续存活。
-2. 新版原生 libbiliroamingx.so 本身不导入 exit/_exit/exit_group；其 fcn.0xe96c 直接解析 APK Signing Block v2，把签名者证书 MD5 与硬编码 d6cd98a96eee91706e8689ddffb9bf68 比较。重签后不等，置 w20=0，根本不调用 Java Utils.c()，因此只把 Utils.c 改成恒 true无效。
-3. 修复：原生文件偏移 0x14550 的 mov w20,wzr（F4 03 1F 2A）改为 mov w20,#1（34 00 80 52）。补丁后 so SHA-256 FEB289DF9CD9C59DE052DF4744BC97C544E20DD57A5A73B8C75599F75B89D75B。该补丁只让宿主校验视重签为通过；首轮 Fix 后匿名首页稳定且能实际打开视频，证明清退问题消除。
-
-## 4. 已集成改动
-
-| 文件/位置 | 改动 | 动态验收状态 |
+| 对象 | 身份 | SHA-256 |
 |---|---|---|
-| classes36 的 kofua.kCN.vYab()Z | 恒返回 true，使资格谓词消费者按已解锁处理 | 静态确定；未登录账号无4级会员却可正常进入首页播放；未证明所有会员功能均由此生效 |
-| native libbiliroamingx.so 0x14550 | 证书MD5比较后的失败分支改为成功状态 | 已实机对照；修复 clean exit |
-| classes36 的 app.revanced.bilibili.utils.Utils.c()Z | 恒返回 true，保留作为 Java验签捷径 | 进包；native旁路成功后该捷径不一定是实际路径 |
-| classes36 kofua.oZt.kbb / nyy.kbb | 注入非下载请求质量掩码 fnval=0x14fd4、fourk=true；Unite另设isNeedTrial=true | 仅静态编译；真实PlayViewUnite的kbb命中为空参数路径，不能计为生效 |
-| classes36 kofua.oZt.Rxi / nyy.Rxi | 注入带请求非下载守卫的回复改写，清QnTrialInfo/clearAb，对受限DASH置needVip=false、vipFree=true | 仅静态编译；最终真实调用日志为空参数路径，未观察到成功改写 |
-| classes36 kofua.Jzr | x-bili-network-bin序列化前强制NetworkType.WIFI | 仅见空Network调用；未证明命中真实播放头，不能计入已生效 |
-| classes42 kofua.TrialQuality | 新增always-on助手、包装器、诊断日志；无独立UI开关 | ART加载并进入入口；目标改写未走到应用分支 |
+| 原始宿主 | samples/Bili-v9.25.0-x1.28.8@bb_show.apk；259,134,763 B | e7d97e846194166b6f93d30695a7aba895aa6b44fcc4c3bb2f9ca9d0f6fd7f40 |
+| 研究 APK | dist/Bili-v9.25.0-x1.28.8-unlock-research.apk；260,924,914 B | **47ebdefc4c7b1d0222c72b2d13d3ad6f7e6cd2a3c1e56b14f243cf3b6e81341a** |
+| 重汇编 classes36 | 8,987,924 B，11,361 类 | 2b46d88311f89b32bad3c136b2a9e265139ff84f49c1322ea012e5df93f0bd52 |
+| 原 libbiliroamingx.so | arm64-v8a；193,208 B | f982628fbd24bf8ad2077a41751b32bf4ec1f7cfd1863e6912281d9cb4bdabde |
+| 修改后同库 | arm64-v8a；193,208 B | feb289df9cd9c59de052df4744bc97c544e20dd57a5a73b8c75599f75b89d75b |
+| 本地测试签证书 | CN=BiliRoamingX-LocalPatch, O=LocalTest, C=CN | c18e2629056613af358a52df20ff279860e089f8a1cce3aebfbeb1e52ee61f5d |
 
-源码级补丁与诊断：work/v925/helper/kofua/TrialQuality.smali、work/v925/apply_patch.py、work/v925/variants/pack_variant.py（work被.gitignore忽略，归档关键报告和最终清单在Git中）。
+最终包相对原 ZIP 只替换 classes36.dex 与 arm64-v8a/libbiliroamingx.so，并新增本地签名条目。classes36 是**整 dex 重新汇编**，只新增 kofua.TrialBridge 类，不包含旧 TrialQuality 或早期诊断类；这不等于字节级最小改动。研究 APK 与历史 v9.22/LSPosed 模块是分开的产物。旧 38f7…APK、旧 classes36 034a…及旧截图均已被本次修订取代。
 
-## 5. 实机验收与反证
+## 2. 最终实现及具体语义
 
-### 已确认
+1. **资格谓词**：将 kofua.kCN.vYab() 静态固定为 true；另一个本地校验谓词 app.revanced.bilibili.utils.Utils.c() 固定为 true。运行中已反射读回。只证明这两个客户端谓词返回 true，不证明 kCN.vYab 是唯一门控或服务器放宽了账号等级、会员权益。
+2. **原生证书旁路**：对原始库文件偏移 0x14550 的四字节 F4 03 1F 2A（mov w20, wzr）改为 34 00 80 52（mov w20, #1）。结果由该样本、原始库哈希和目标字节强校验；脚本为 patches/v925/make_native_lib.py，实际 Capstone 解码及最终库哈希已核对。它解除这一层原生证书绑定，不表示其他保护消失。测试签名与原厂不同。
+3. **实时 Unite 请求**：kofua.oZt.kbb 委托给 TrialBridge.unlockRequest。仅若 getVod() 是非空 VideoVod，则反射写入 setIsNeedTrial(true)、setFnval(0x14fd4 = 85972)、setFourk(true)，保留 download 原值并读回。与独立审查指出的 R-04 相关，修订版补回原 kbb 的 getMutableExtraContentMap().put("is_need_view_info","true") 和 getVod().getDownload() 调用点。两项在独立于主改写的兼容 try/catch 中顺序执行、共用一个隔离块，异常仅记日志；getDownload 是只读方法，这里恢复的是调用点而非状态写入。它仍是整体委托，未完整复制原方法所有条件分支（包括原 lwo.PSV.igr→NPv/muo 路径及 HPP 条件）、额外配置和埋点，属于中风险余项。
+4. **实时 Unite 回复**：kofua.oZt.Rxi 一进入就调用 TrialBridge.unlockReply(p3)，在宿主处理前改写。若回复持有 QnTrialInfo 则清除；对 hasDashVideo、hasMultiDashVideo 或 hasSegmentVideo 为真且 needVip==true 的流写 needVip=false、vipFree=true；不写 URL、不生成密钥、不动普通免费档、不改无内容的 CONTENT_NOT_SET 占位流。VERIFY 是：回复只在这一客户端标志层被改写，未覆盖计时器、下载器、试看原因、其他鉴权、CDN 或 DRM。
+5. **网络元数据**：kofua.Jzr 在 Network.toByteArray 前强制 Network.type=WIFI，作用于全局 RPC 元数据而非只播放。此功能随最终包发布，但没有抓包或服务器反馈证明其必要性与跨接口安全性。
+6. **旧 playurl 路径**：nyy 的 PlayViewReq/Reply 保持原版；启动器实际走 Unite，不把结论外推到未触发的旧接口或特殊请求。
 
-- 全新卸载重装最终 F1F6…APK，仍为本地测试证书；设备重装后读取 base.apk SHA-256 与发行文件一致（f1f674…aa81）。冷启动到闭源首次说明，手动“了解”→宿主隐私提示→同意→拒绝通知权限→偏好页“暂不选择”→匿名首页正常加载推荐内容。截图见 [首页](../evidence/v925/home.png)、[说明后的宿主隐私提示](../evidence/v925/privacy-after-welcome.png)。
-- 匿名首页打开真实视频，详情正常显示评论/作者/互动栏与视频画面（[实际播放](../evidence/v925/playing.png)）；应用进程持续存活数分钟，没有旧候选的 VerifyError FATAL 或 Zygote exited cleanly(0)。
-- 修复期间曾出现一次 VerifyError：nyy.Rxi后段复用了保存请求的寄存器 p2，导致类型变成 Object。已将请求对象另存到新增局部寄存器 v3（oZt.Rxi同理用v24保留），重建后真实播放未再出现 VerifyError。
-- Frida插桩曾引起 frida-agent 自身递归栈溢出（backtrace 512帧均在 /memfd:frida-agent-64.so）及之后BiliBootProtector安全模式；这是测试工具问题，不计成最终APK崩溃。最终验收进程未附加Frida。
+源码与构建：patches/v925/bridge-src/kofua/TrialBridge.java、bridge/kofua/TrialBridge.smali、apply_inline_patch.py、make_native_lib.py、pack_inline.py、patches/v925/README.md。
 
-### 未完成／反证
+## 3. 证据与结论
 
-- 最终诊断版在真实点击推荐视频后，logcat标签 BiliRoamingX-Unlock 仅出现 ENTER_MARK → MARK_REQ_NULL、ENTER_UNITE_REPLY → REPLY_REQ_NULL；没有出现 LIVE_UNITE_REQUEST_PATCHED、LIVE_UNITE_DASH_FLIPPED、LIVE_UNITE_REPLY_DONE。重装、重启、多个视频复测一致。
-- 网络助手只打印 ENTER_NETWORK → WIFI_NULL_GUARD；未见 LIVE_NETWORK_WIFI_SET。jzr注入点疑似非真实播放头路径。
-- mcO.XEv加入路由诊断后，播放期间未观察到所选Hook类名，表明当前版本实际RPC/播放管线没有按预期调用所修改的oZt/nyy入口。日志证据存于 [diagnostics-observed.md](../evidence/v925/diagnostics-observed.md)、[final-runtime.txt](../evidence/v925/final-runtime.txt)。
-- 未登录真实大会员测试账号，无服务端抓包，无4K/HDR/1080P+或无限试看次数测量。删除门禁可能放行了依赖资格判断的其它功能，但无法保证全部安全。
-- 原生补丁仅针对此样本字节偏移和MuMu/Houdini环境；测试签名只可侧载本机，不能覆盖官方原签。
+### E-001 产物、原生字节与本地安装
 
-## 6. 队友分工与审查
+最终 ZIP 经 zipalign -f -p 4、apksigner v2/v3 签名，单 signer 为上述本地证书；apksigner verify 显示 v1=false、v2=true、v3=true、v3.1=false、v4=false。包里 classes36 与构建输出 work/v925/variants/final-clean3-classes36.dex 同摘要，最终打包文件为 work/v925/build/final-clean3-signed.apk；无编号前缀的旧 work/v925/build/final-clean-signed.apk 属于已淘汰的 38f7…候选，不用于交付。native 库与独立解码的字节补丁同摘要。用 adb 卸载旧包再全新安装研究 APK，设备 base.apk 实算为 47ebdefc…341a。清空旧进程后冷启动 tv.danmaku.bili/.MainActivityV2，首次处理使用说明、隐私与通知弹层后进入匿名首页；本次 MuMu 重装后的活动应用虚拟屏为 wm display 41，PID **53026**。独立审查另确认未改变的 23,259 个归档条目保持一致、只有两载荷不同、新增唯一类为 TrialBridge。
 
-- web-recon：开源最后版、闭源1.28.x限制和旧TrialVipQuality语义调研。
-- static-dex：9.22版门禁与旧试用定位；本轮亲自/静态脚本定位1.28.8类结构并构造诊断。
-- native-re：独立完成新版so新旧对比、字符串仿真、证书MD5计算、验证fcn.e96c和两种最小补丁字节；报告v925-native-findings.md。其“退出由上层消费失败结果”判断经设备对照验证的是clean exit触发；最终具体Java退出调用未完整证明，但native A补丁消除退出是实测。
-- reviewer-925：独立只读审查首版Java方案，发现isEnabled死代码、回复缺少非下载门禁、fnval强制属于扩大范围、重编译缺DEBUG_INFO。回复门禁及死代码已修；fnval作为用户“去画质限制”需求保留并披露；重编译风险由无语义重编译对照与最终真机验证覆盖。
-- 历史verified LSPosed模块仍保留在dist/BiliUnlock-LSPosed-1.0.0.apk，是旧9.22环境的另一路线，不是本次1.28.8结果。
+复现：Get-FileHash dist/Bili-v9.25.0-x1.28.8-unlock-research.apk -Algorithm SHA256；apksigner verify --verbose --print-certs 该 APK；python patches/v925/make_native_lib.py .；adb install 该 APK。display 编号会随重装变化，不能机械复用 41。
 
-## 7. 复现与文件组织
+### E-002 最终安装的纯 logcat 真实播放
 
-- 最终发行APK在 dist/；旧9.22内置试验包归入 dist/archive/，勿混用。
-- 校验清单 dist/SHA256SUMS.txt。
-- 新报告与native证据入库；samples/work/reference等大文件与本地测试keystore不入库。
-- 本实验未达到“无限试用/全画质实际生效”的验收门，后续应沿RpcEngine/IGNET真实入口做字节级请求响应拦截，或回到已验证的LSPosed路线开发适配1.28.8的模块。
-## 8. 2026-12-27 补充动态复核（结论更新）
+证据 evidence/v925/final-clean-runtime.txt。没有 Frida 附加时清空 logcat，在匿名首页点普通推荐视频，约 12 秒后活动页为 UnitedBizDetailsActivity，PID 53026 仍在运行，随后截图。日志保留下列应用自报事件：
 
-本轮对稳定实验包做只读 Frida 入口追踪，修正了此前“实际播放不经过 mcO.XEv / oZt.Rxi”的判断：落地页点击普通推荐卡片后，mcO.XEv 确实收到 `PlayViewUnite`（437 字节），随后 oZt.kbb 收到非空 PlayViewUniteReq，oZt.Rxi 收到非空 PlayViewUniteReply、请求对象及空异常；调用栈为 oZt.Rxi ← Jzr.igr ← Rss.igr ← Ygl.run。因此后续工作应聚焦于修复真实非空消息上的改写与参数传递，而不是继续寻找另一个 RPC 入口。
+    BRIDGE_REQ vod=true
+    BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+    BRIDGE_REQ_COMPAT extraSet=true download=0
+    BRIDGE_RXI_ENTRY
+    BRIDGE_REPLY_OK hasQn=false cleared=false total=5 media=2 changed=0
 
-对照结果仍未通过验收：稳定归档包无 Frida 时只输出请求/回复空参日志；改为先校验再记日志、或让回复改写只依赖 reply 的助手后，仍只有 MARK_REQ_NULL/REPLY_NULL。重编 classes36 的诊断候选 trace-rxi6 清洁安装可启动，但真实播放出现 ResolveAndPlayPlayable 的 BusinessException（对 null 调 getClass），仅作失败实验，不作交付。新助手覆盖安装还观察到 libbiliroamingx.so +0x1b640 原生 SIGSEGV，卸载重装可消除部分实例，根因未明。
+该摘录捕获窗口内应用桥接日志无 ERR/FATAL/VerifyError（error-bridge 分支没有触发）。这证明最终包 kbb、Rxi 确实进入真实业务路径，真实请求对象被改字段并在桥接内读回，兼容副作用成功设置 extra 并读取原 download=0；最终真实回复仅检查到 5 条流、2 条带视频负载，changed=0，未观察到崩溃。**注意这是应用自报的脱敏日志，不是独立抓包；它不证明序列化后发送到服务端的字节、服务端是否接受新字段或视频实际画质。** 截图见 evidence/v925/final-clean-home.png、final-clean-playing.png。
 
-- 只读动态摘录与结论边界：[dynamic-rxi-trace-20261227.md](../evidence/v925/dynamic-rxi-trace-20261227.md)
-- 原始 Frida 跟踪：[frida-rxi-trace-20261227.json](../evidence/v925/frida-rxi-trace-20261227.json)
-- 发行实验APK字节未变（SHA256 F1F674C0673EB5717D3E9A99CC6CB9266612CF6CAB57DABAA7DF65CD876CAA81）；设备已恢复安装该归档包。
-- 当前仍只能判为实验：没有 LIVE_* 业务改写日志或字段读回/抓包能证明请求实际发送时带有试用/画质掩码、回复实际给会员流去锁。无限试用、画质解锁与完整验收门仍未达成。
+复现（重装后替换实际 display）：adb logcat -c；adb shell input -d 41 tap 180 330；adb logcat -d -v time | Select-String 'BiliRoamingX-Unlock.*BRIDGE_|FATAL EXCEPTION|VerifyError'。
+
+### E-003 最终安装运行时谓词
+
+纯 logcat 之后，以只读 Frida 对同 PID 读取，evidence/v925/check-methods-final.json：kCN.vYab=true、Utils.c=true。第三行 oZt ERR TypeError: not a function 是该检查脚本对 oZt 的附加访问出错，未产生任何 oZt 方法结果，本报告不采用该行证明桥接；桥接调用由 E-002 证明。此探针不影响 E-002 采集时的无附加状态，也不把谓词 true 当作画质成功。
+
+复现：先启动本地 frida-server-17，再 D:/OpenCode Workspace/reverse-lab/toolchain/venv/Scripts/python.exe work/v925/run_check_methods.py 53026。
+
+### E-004 生产回复桥接的合成消息自测
+
+evidence/v925/synth-selftest.json、evidence/v925/check-methods-final.json，以及实机恢复的 BRIDGE_REQ_COMPAT 日志。用只读 Frida 直接调用最终安装里的生产 TrialBridge.unlockRequest/unlockReply，参数是 Java/Kotlin 构造器在内存中合成的 protobuf，不是官方网络响应。ok=true。
+
+| 合成对象 | 调用前 | 调用生产函数后 |
+|---|---|---|
+| 请求 | trial=false, fnval=272, fourk=false, download=0 | trial=true, fnval=85972, fourk=true, download=0；再次调用保持同值 |
+| DASH q125 | hasDashVideo=true, needVip=true, vipFree=false | needVip=false, vipFree=true |
+| 免费 DASH q80 | hasDashVideo=true, needVip=false | 不变 |
+| MULTI_DASH q116 | hasMultiDashVideo=true, needVip=true | needVip=false, vipFree=true |
+| SEGMENT q112 | hasSegmentVideo=true, needVip=true | needVip=false, vipFree=true |
+| 占位 q112 | CONTENT_NOT_SET 无视频负载、needVip=true | 保持原样 |
+
+带 QnTrialInfo 的合成回复处理后 hasQnTrialInfo=false，changed=3，第二次调用 changed=0；无视频负载的占位保持；请求再次调用幂等。部分合成路径也有 BRIDGE_REPLY_OK 日志留证。此实验覆盖本地分支、三类视频载体、幂等性和保守性，q125/q116/q112 是测试档位，不是已经拿到或解码的会员媒体。
+
+复现：先编译并在设备运行匹配的 synth_selftest_bundle.js（其构建源码在被忽略的 work/v925，当前交付只保存结果快照），再 D:/OpenCode Workspace/reverse-lab/toolchain/venv/Scripts/python.exe work/v925/run_synth.py 53026。
+
+### E-005 真实匿名响应的反证与证据边界
+
+最终纯日志只自报真实回复 total=5/media=2/changed=0；结合此前对不同插桩构建的只读 Frida 探针，实际观察到的匿名 UniteReply 的 topQuality=32、qnTrial=false。有限表达的 q80/q64 为无负载，只有普通 q32/q16 是 DASH；q112 带 needVip=true 但 hasDash/hasMultiDashVideo/hasSegmentVideo 全 false、ContentCase=CONTENT_NOT_SET、播放标识为空，不是可取流的会员视频。download=1 的观察没有产生更好的流。原始矩阵 evidence/v925/matrix-A.json、B、D、E、F、G 可完整解析；C 因探针每行截断只可作前缀参考。这些是**旧插桩构建上的历史观察，不归为最终 APK 的行为**；最终结论由 E-002/E-004 约束。
+
+因此，**本地谓词去门控、真实请求对象改写和生产桥接的合成受限流处理已验证；匿名真实响应没有受限 DASH 媒体，真实会员画质端到端为 candidate。** 未登录账号，未做会员/非会员 A/B，也没有真实 HDR/4K、试看次数、计时、弹窗、切集、下载或 DRM 成功证据。
+
+### F 编号结论
+
+- **F-001 / validated，仅本地构件**：最终 APK 构建/签名身份一致、可全新安装冷启动；kCN.vYab 与 Utils.c 返回 true；真实 Unite 请求对象经生产桥接写为 trial/fnval/fourk 并读回，且触发回复入口。E-001、E-002、E-003。服务端接受及最终 wire 字节未验证。
+- **F-002 / validated，仅合成消息**：生产回复桥接清 QnTrialInfo，对三类带负载且受限视频流写非 VIP 标志，免费档与空占位不变，重复调用幂等。E-001 静态源码、E-004 动态自测。
+- **F-003 / candidate**：若官方接口向测试账号下发真实受限媒体且播放器、CDN、鉴权、计时器等接受局部标志改写，可能解除部分客户端限制；当前无真实成功证据。E-002、E-005。
+
+## 4. 风险、未完成项与独立复核
+
+- 本版本不恢复旧版的所有原样行为：R-04 的 extra view info 与 download 读取已补回并实机见 BRIDGE_REQ_COMPAT；其余 kbb 条件分支和埋点未等价回归，属于兼容性风险，不是完整原函数复刻。
+- R-05：对所有非空 VideoVod 无条件设 trial/4K/fnval，包括普通用户与可能的已有会员；没有按账号、页面、下载、版本隔离，也没有远程开关，可能改变免费播放策略或被服务端拒绝，未实测。
+- R-06：回复处理无差别清除 QnTrialInfo（即使没有修改任何流），且只修改一种客户端 VIP 标志；可能造成试看元数据与其他限制不同步，DRM/下载/计时器/其他门控未处理。
+- R-07：全局 WIFI 元数据改写影响其他 RPC 的副作用未验证。R-08：classes36 整包重汇编可能影响 ART 校验或行为，仅 MuMu x86_64/Android15/Houdini 转译环境测过，未测 ARM64 真机/其他 ROM/官方签名升级/热更新。
+- R-09/R-11：矩阵是旧构建快照，C 截断；部分重放脚本、完整 raw 日志和合成 bundle 在被忽略 work 中，tracked 证据为一次性快照而非独立可重新打包运行的自动测试。
+- R-10：生产桥保留 Log.e 诊断字符串及异常堆栈，尚无开关；可能产生日志噪声，正式产品化前应改为可关闭诊断。
+- 独立审查队友 review-v925-final 对旧 38f7… 的完整意见和本次修订复验见 docs/review-v925-final.md；独立审查与主执行自测分开记录。独立复验（02:30）确认新 APK、DEX、原生库、签名、对齐和源码—运行对应，R-04 主要修复成立，R-01 旧清单为当时唯一发布硬阻断；在研究构建且清单重建的条件性通过（Conditional GO）下可交研究材料，真实会员画质成品结论仍为不通过（NO-GO）。截图仅由执行侧截图/归档，独立审查模型未能目视像素。
+
+## 5. 工程整理与交付边界
+
+最终研究 APK、idsig 在 dist；旧 gateoff 内置包和旧诊断 bundle 归档在 work/archive，历史 LSPosed 模块保留但不混用结论。可追踪：README、报告、evidence/v925、patches/v925；被忽略：samples、reference、work、keystore、APK/DEX/SO。dist/SHA256SUMS.txt 在最终文档写入后重算，只列当前保留文件。GitHub fork https://github.com/GooZooYn/BiliRoamingX 的独立 research/v925-unlock-final 保存研究交付；不推大体积派生 APK、宿主源码、私有密钥、真实账号资料或凭据。构建/刷机对象为本地自有样本，重签与原厂签名不同，安装研究包可能要求清数据，测试用途。
+
+**一句话：这次交付是带真实调用、局部兼容性修订、合成自测和明确反证的研究构建；本地去门控与对象改写有据，真实会员 HDR/4K/无限试看尚无端到端证据，保持 candidate。**

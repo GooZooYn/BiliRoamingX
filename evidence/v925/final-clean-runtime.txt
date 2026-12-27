@@ -1,0 +1,9 @@
+# Sanitized excerpt from pure adb logcat capture; package pid 53026; host v9.25.0/x1.28.8; final APK SHA-256 47ebdefc4c7b1d0222c72b2d13d3ad6f7e6cd2a3c1e56b14f243cf3b6e81341a.
+# Only BiliRoamingX-Unlock BRIDGE_* event lines are retained; full raw capture stays in ignored work/v925/logs/.
+# fatal_or_verify_or_bridge_error_matches=0
+
+12-28 02:24:25.097 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ vod=true
+12-28 02:24:25.111 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+12-28 02:24:25.112 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_COMPAT extraSet=true download=0
+12-28 02:24:25.347 E/BiliRoamingX-Unlock(53026): BRIDGE_RXI_ENTRY
+12-28 02:24:25.351 E/BiliRoamingX-Unlock(53026): BRIDGE_REPLY_OK hasQn=false cleared=false total=5 media=2 changed=0

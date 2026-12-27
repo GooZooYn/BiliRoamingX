@@ -1,0 +1,174 @@
+{
+  "reqBefore": {
+    "getIsNeedTrial": "false",
+    "getFnval": "272",
+    "getFourk": "false",
+    "getDownload": "0"
+  },
+  "reqAfter": {
+    "getIsNeedTrial": "true",
+    "getFnval": "85972",
+    "getFourk": "true",
+    "getDownload": "0"
+  },
+  "reqAgain": {
+    "getIsNeedTrial": "true",
+    "getFnval": "85972",
+    "getFourk": "true",
+    "getDownload": "0"
+  },
+  "replyBefore": {
+    "hasQn": "true",
+    "count": 5,
+    "streams": [
+      {
+        "content": "DASH_VIDEO",
+        "hasDash": "true",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "true",
+        "vipFree": "false",
+        "quality": "125"
+      },
+      {
+        "content": "DASH_VIDEO",
+        "hasDash": "true",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "false",
+        "vipFree": "false",
+        "quality": "80"
+      },
+      {
+        "content": "MULTI_DASH_VIDEO",
+        "hasDash": "false",
+        "hasMulti": "true",
+        "hasSegment": "false",
+        "needVip": "true",
+        "vipFree": "false",
+        "quality": "116"
+      },
+      {
+        "content": "SEGMENT_VIDEO",
+        "hasDash": "false",
+        "hasMulti": "false",
+        "hasSegment": "true",
+        "needVip": "true",
+        "vipFree": "false",
+        "quality": "112"
+      },
+      {
+        "content": "CONTENT_NOT_SET",
+        "hasDash": "false",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "true",
+        "vipFree": "false",
+        "quality": "112"
+      }
+    ]
+  },
+  "replyAfter": {
+    "hasQn": "false",
+    "count": 5,
+    "streams": [
+      {
+        "content": "DASH_VIDEO",
+        "hasDash": "true",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "false",
+        "vipFree": "true",
+        "quality": "125"
+      },
+      {
+        "content": "DASH_VIDEO",
+        "hasDash": "true",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "false",
+        "vipFree": "false",
+        "quality": "80"
+      },
+      {
+        "content": "MULTI_DASH_VIDEO",
+        "hasDash": "false",
+        "hasMulti": "true",
+        "hasSegment": "false",
+        "needVip": "false",
+        "vipFree": "true",
+        "quality": "116"
+      },
+      {
+        "content": "SEGMENT_VIDEO",
+        "hasDash": "false",
+        "hasMulti": "false",
+        "hasSegment": "true",
+        "needVip": "false",
+        "vipFree": "true",
+        "quality": "112"
+      },
+      {
+        "content": "CONTENT_NOT_SET",
+        "hasDash": "false",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "true",
+        "vipFree": "false",
+        "quality": "112"
+      }
+    ]
+  },
+  "replyAgain": {
+    "hasQn": "false",
+    "count": 5,
+    "streams": [
+      {
+        "content": "DASH_VIDEO",
+        "hasDash": "true",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "false",
+        "vipFree": "true",
+        "quality": "125"
+      },
+      {
+        "content": "DASH_VIDEO",
+        "hasDash": "true",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "false",
+        "vipFree": "false",
+        "quality": "80"
+      },
+      {
+        "content": "MULTI_DASH_VIDEO",
+        "hasDash": "false",
+        "hasMulti": "true",
+        "hasSegment": "false",
+        "needVip": "false",
+        "vipFree": "true",
+        "quality": "116"
+      },
+      {
+        "content": "SEGMENT_VIDEO",
+        "hasDash": "false",
+        "hasMulti": "false",
+        "hasSegment": "true",
+        "needVip": "false",
+        "vipFree": "true",
+        "quality": "112"
+      },
+      {
+        "content": "CONTENT_NOT_SET",
+        "hasDash": "false",
+        "hasMulti": "false",
+        "hasSegment": "false",
+        "needVip": "true",
+        "vipFree": "false",
+        "quality": "112"
+      }
+    ]
+  },
+  "ok": true
+}
