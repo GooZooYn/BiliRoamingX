@@ -1,0 +1,35 @@
+12-28 11:30:19.509 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ vod=true
+12-28 11:30:19.522 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+12-28 11:30:19.526 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_COMPAT extraSet=true download=0
+12-28 11:30:19.642 E/BiliRoamingX-Unlock(53026): BRIDGE_RXI_ENTRY
+12-28 11:30:19.662 E/BiliRoamingX-Unlock(53026): BRIDGE_REPLY_OK hasQn=false cleared=false total=5 media=2 changed=0
+12-28 11:30:21.675 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ vod=true
+12-28 11:30:21.682 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+12-28 11:30:21.685 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_COMPAT extraSet=true download=0
+12-28 11:30:21.787 E/BiliRoamingX-Unlock(53026): BRIDGE_RXI_ENTRY
+12-28 11:30:21.802 E/BiliRoamingX-Unlock(53026): BRIDGE_REPLY_OK hasQn=false cleared=false total=5 media=2 changed=0
+12-28 11:30:25.103 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ vod=true
+12-28 11:30:25.109 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+12-28 11:30:25.111 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_COMPAT extraSet=true download=0
+12-28 11:30:25.203 E/BiliRoamingX-Unlock(53026): BRIDGE_RXI_ENTRY
+12-28 11:30:25.216 E/BiliRoamingX-Unlock(53026): BRIDGE_REPLY_OK hasQn=false cleared=false total=5 media=2 changed=0
+12-28 11:30:28.581 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ vod=true
+12-28 11:30:28.587 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+12-28 11:30:28.589 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_COMPAT extraSet=true download=0
+12-28 11:30:28.687 E/BiliRoamingX-Unlock(53026): BRIDGE_RXI_ENTRY
+12-28 11:30:28.700 E/BiliRoamingX-Unlock(53026): BRIDGE_REPLY_OK hasQn=false cleared=false total=5 media=2 changed=0
+12-28 11:46:41.220 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ vod=true
+12-28 11:46:41.228 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+12-28 11:46:41.234 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_COMPAT extraSet=true download=0
+12-28 11:46:41.366 E/BiliRoamingX-Unlock(53026): BRIDGE_RXI_ENTRY
+12-28 11:46:41.381 E/BiliRoamingX-Unlock(53026): BRIDGE_REPLY_OK hasQn=false cleared=false total=5 media=2 changed=0
+12-28 11:47:43.177 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ vod=true
+12-28 11:47:43.196 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+12-28 11:47:43.202 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_COMPAT extraSet=true download=0
+12-28 11:47:43.310 E/BiliRoamingX-Unlock(53026): BRIDGE_RXI_ENTRY
+12-28 11:47:43.338 E/BiliRoamingX-Unlock(53026): BRIDGE_REPLY_OK hasQn=false cleared=false total=5 media=2 changed=0
+12-28 11:51:53.621 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ vod=true
+12-28 11:51:53.630 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_OK trial=true fnval=85972 fourk=true
+12-28 11:51:53.635 E/BiliRoamingX-Unlock(53026): BRIDGE_REQ_COMPAT extraSet=true download=0
+12-28 11:51:53.730 E/BiliRoamingX-Unlock(53026): BRIDGE_RXI_ENTRY
+12-28 11:51:53.755 E/BiliRoamingX-Unlock(53026): BRIDGE_REPLY_OK hasQn=false cleared=false total=6 media=3 changed=0

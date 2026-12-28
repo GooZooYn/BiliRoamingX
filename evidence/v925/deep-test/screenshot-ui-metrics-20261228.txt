@@ -1,0 +1,24 @@
+MuMu observation audit - generated from local ignored capture files
+These are read-only metrics, not a replacement for the original PNG/UI XML in work/v925/deep-test/.
+ctrl.png: size=(720, 1280) bytes=6358 unique_colors=1 min=0 max=0 pixels_any_channel_gt30=0 PIL_getbbox_nonzero=None
+current.png: size=(720, 1280) bytes=6358 unique_colors=1 min=0 max=0 pixels_any_channel_gt30=0 PIL_getbbox_nonzero=None
+ui-controls.xml: xml_bytes=74875 nodes=198 text_nodes=46 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 0, '解剖坚果墙': 2, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 解剖坚果墙后，我们才知道它为什么流泪...
+ui-controls2.xml: xml_bytes=74910 nodes=198 text_nodes=46 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 0, '解剖坚果墙': 2, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 解剖坚果墙后，我们才知道它为什么流泪...
+ui-home.xml: xml_bytes=85072 nodes=228 text_nodes=47 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 4, '解剖坚果墙': 2, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 三体IF线：假如宇宙存在高维星际法庭，地球起诉三体文明，上演宇宙级逆转裁判 | 解剖坚果墙后，我们才知道它为什么流泪...
+ui-normal.xml: xml_bytes=74901 nodes=198 text_nodes=46 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 0, '解剖坚果墙': 2, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 解剖坚果墙后，我们才知道它为什么流泪...
+ui-quality-attempt.xml: xml_bytes=53178 nodes=139 text_nodes=27 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 0, '解剖坚果墙': 2, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 合集 · 第3集     解剖坚果墙后，我们才知道它为什么流泪...  ‎51.8万播放 
+ui.xml: xml_bytes=85073 nodes=228 text_nodes=47 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 5, '解剖坚果墙': 2, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 三体if线 | 三体IF线：假如宇宙存在高维星际法庭，地球起诉三体文明，上演宇宙级逆转裁判 | 解剖坚果墙后，我们才知道它为什么流泪...
+ui2.xml: xml_bytes=76917 nodes=203 text_nodes=43 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 5, '解剖坚果墙': 0, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 三体IF线：假如宇宙存在高维星际法庭，...   | 合集 · 三体if动画
+ui3.xml: xml_bytes=76918 nodes=203 text_nodes=43 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 5, '解剖坚果墙': 0, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 三体IF线：假如宇宙存在高维星际法庭，...   | 合集 · 三体if动画
+ui4.xml: xml_bytes=76918 nodes=203 text_nodes=43 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 5, '解剖坚果墙': 0, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 三体IF线：假如宇宙存在高维星际法庭，...   | 合集 · 三体if动画
+ui5.xml: xml_bytes=76773 nodes=203 text_nodes=44 counts={'清晰度': 0, '画质': 0, '4K': 0, 'HDR': 0, '高帧率': 0, '杜比': 0, '三体': 5, '解剖坚果墙': 0, 'StoryTransparentActivity': 0} text_1080=0
+  sample_titles= 三体IF线：假如所有面壁者几乎全败，唯...   | 合集 · 三体if动画 | 三体：刺破人类谎言之幕 破壁计划自此诞生！

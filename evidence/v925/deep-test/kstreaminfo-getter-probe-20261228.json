@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-28",
+  "device": "MuMu 127.0.0.1:16384 Android 15 x86_64",
+  "pid": 53026,
+  "installed_apk_sha256": "47ebdefc4c7b1d0222c72b2d13d3ad6f7e6cd2a3c1e56b14f243cf3b6e81341a",
+  "probe": "passive Java getter instrumentation and Java.choose instance sampling; no app object mutations",
+  "observed": {
+    "counts": {
+      "CLASS_RESOLVED": 1,
+      "HOOK_OK": 4,
+      "CTORS": 1,
+      "SCAN_TOTAL": 19
+    },
+    "samples": [
+      {
+        "kind": "CLASS_RESOLVED",
+        "detail": "class com.bapis.bilibili.playershared.KStreamInfo",
+        "count": 1
+      },
+      {
+        "kind": "HOOK_OK",
+        "detail": "getNeedVip overloads=1",
+        "count": 1
+      },
+      {
+        "kind": "HOOK_OK",
+        "detail": "getVipFree overloads=1",
+        "count": 2
+      },
+      {
+        "kind": "HOOK_OK",
+        "detail": "getNeedLogin overloads=1",
+        "count": 3
+      },
+      {
+        "kind": "HOOK_OK",
+        "detail": "getQuality overloads=1",
+        "count": 4
+      },
+      {
+        "kind": "CTORS",
+        "detail": "3",
+        "count": 1
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 1
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 2
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 3
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 4
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 5
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 6
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 7
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 8
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 9
+      },
+      {
+        "kind": "SCAN_TOTAL",
+        "detail": "0",
+        "count": 10
+      }
+    ]
+  }
+}

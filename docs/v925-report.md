@@ -102,3 +102,9 @@ evidence/v925/synth-selftest.json、evidence/v925/check-methods-final.json，以
 最终研究 APK、idsig 在 dist；旧 gateoff 内置包和旧诊断 bundle 归档在 work/archive，历史 LSPosed 模块保留但不混用结论。可追踪：README、报告、evidence/v925、patches/v925；被忽略：samples、reference、work、keystore、APK/DEX/SO。dist/SHA256SUMS.txt 在最终文档写入后重算，只列当前保留文件。GitHub fork https://github.com/GooZooYn/BiliRoamingX 的独立 research/v925-unlock-final 保存研究交付；不推大体积派生 APK、宿主源码、私有密钥、真实账号资料或凭据。构建/刷机对象为本地自有样本，重签与原厂签名不同，安装研究包可能要求清数据，测试用途。
 
 **一句话：这次交付是带真实调用、局部兼容性修订、合成自测和明确反证的研究构建；本地去门控与对象改写有据，真实会员 HDR/4K/无限试看尚无端到端证据，保持 candidate。**
+
+## 6. 追加轮：MuMu 复测与联网深度核证（2026-12-28）
+
+已追加 [虚拟机复测与联网深度核证报告](v925-deep-test-report.md)。在同一个 47EB… 研究包、MuMu Android 15、PID 53026 的匿名真实播放中，三次 logcat 均再次记录请求改写 `trial=true/fnval=85972/fourk=true`、回复入口和 `changed=0`（`total=5/media=2`，第三次 `total=6/media=3`）。补采的 12:09:40 环形缓冲区事后快照保留 1411 行未过滤原文，归档过滤输出 35 行（含 11:30 的四组同格式记录）；该窗口无 Fatal/VerifyError 文本。`changed=0` 仅指本地 Java 回复对象没有满足条件的受限媒体可改，不证明 wire/服务端切换会员流。因匿名返回没有可触发的受限媒体，真实会员画质仍未被验证；UI 树未稳定给出清晰度菜单，物理屏截图全黑，本轮不把截图当画质证据。
+
+联网核证确认社区关于 9.x Kotlin `KStreamInfo` 的线索有本地实体：原始 classes22 确有 `com.bapis.bilibili.playershared.KStreamInfo/KQnGroup/KVideoVod` 与 kotlinx protobuf getter，质量策略等类有真实交叉引用。但同一进程的只读探针 19 轮扫描计数均为 0（每种事件样本上限 10，JSON 仅存前 10 轮记录），旧 `PlayViewUniteReply` 有 2 个活实例，KStreamInfo/KVodInfo/KVideoVod/KQnGroup/QnGroup 均为 0，未记录 getter 或构造器回调命中。故只把 K 路径视为未被本轮匿名路径证实的候选，不交付未经验证的 K patch。外证限定与字段核对已写入深测报告：镜像 `vip_free=14`/`support_drm=17` 与本地 `KStreamInfo @ProtoNumber(14)/(17)` 实际一致，复核员对此的冲突意见已按本地注解读数纠正，镜像仍非官方且不能单独证明行为；所需外部条件是普通非大会员（或过期大会员）测试账号，验收步骤见深测报告第 4 节。

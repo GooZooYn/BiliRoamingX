@@ -1,0 +1,51 @@
+# 设备只读快照与原始日志补档（2026-12-28）
+
+> 执行者：lead；补采时间：2026-12-28 12:09:40–12:10:34（设备与宿主均为 CST/+08:00）。只读 adb logcat/属性/进程查询，没有重新安装、修改 APK 或触发新的播放。
+
+## 设备与进程
+
+```text
+$ adb -s 127.0.0.1:16384 get-state
+device
+$ adb -s 127.0.0.1:16384 shell pidof tv.danmaku.bili
+53026
+$ adb -s 127.0.0.1:16384 shell date
+Mon Dec 28 12:09:40 CST 2026
+$ adb -s 127.0.0.1:16384 shell getprop ro.product.cpu.abilist
+x86_64,arm64-v8a,x86
+$ adb -s 127.0.0.1:16384 shell getprop ro.build.version.release
+15
+$ adb -s 127.0.0.1:16384 shell sha256sum .../base.apk
+47ebdefc4c7b1d0222c72b2d13d3ad6f7e6cd2a3c1e56b14f243cf3b6e81341a  /data/app/~~W79F91gzaX3p1MxPgD6JYQ==/tv.danmaku.bili-U9JKQV2-iS0f1U4X_hQsRg==/base.apk
+$ adb -s 127.0.0.1:16384 shell wm size
+Physical size: 720x1280
+$ adb -s 127.0.0.1:16384 shell whoami
+root
+$ adb -s 127.0.0.1:16384 shell 'ps -A | grep frida'
+root 64124 1 14897956 77984 do_sys_poll 0 S frida-server-17
+```
+
+`abilist` 含 x86_64 与 arm64-v8a；Host ABI 与早先原生回溯的转译记录表明本轮是模拟器/Houdini 环境，不能当作 ARM64 真机结果。frida-server-17 是调试服务，采样期间存在；最终包纯日志采集时无 Frida 附加的旧证据另见主报告。
+
+## 补查时的前台活动
+
+`adb -s 127.0.0.1:16384 shell dumpsys activity activities | Select-String 'mResumedActivity|topResumedActivity|ResumedActivity:'` 在 12:09:40 附近的输出（前三条）：
+
+```text
+topResumedActivity=ActivityRecord{259534799 u0 tv.danmaku.bili/com.bilibili.video.story.StoryTransparentActivity t1460}
+topResumedActivity=ActivityRecord{214257460 u0 app.lawnchair/.LawnchairLauncher t2}
+ResumedActivity: ActivityRecord{259534799 u0 tv.danmaku.bili/com.bilibili.video.story.StoryTransparentActivity t1460}
+```
+
+该快照佐证 `tv.danmaku.bili/com.bilibili.video.story.StoryTransparentActivity` 确为本轮观察到的应用 Activity；它是 12:09 的补采，不声称重建 11:51 当时的完整任务栈。11:51 当时页面身份来自执行过程记录。
+
+## 本轮原始 logcat 补档
+
+采样时刻读取当前仍存活的同一 PID 缓冲：`adb -s 127.0.0.1:16384 logcat -d --pid=53026 -v time`。未过滤原始输出的本次快照共 1411 行，保留在忽略目录 `work/v925/deep-test/logs/logcat-deep-pid53026-unfiltered.txt`，SHA-256 `2fa885ed751f268e4c4bedb4d6d16fd6b4be4a859b5b917cf133db023676e25f`。
+
+过滤规则 `BRIDGE_|Fatal signal|VerifyError` 的完整输出共 35 行，已归档为 [logcat-deep-filtered-20261228.txt](logcat-deep-filtered-20261228.txt)，SHA-256 `df0c779d07339f8d9602450e2f0610c55c14e6e29fc588ce5fbd9dc4e883e070`。它包括：
+- 11:30:19–11:30:28 的 4 组额外桥接往返（主报告未逐条讨论，同样 total=5/media=2/changed=0）；
+- 11:46:41、11:47:43、11:51:53 三组目标读取，与运行期摘录逐字一致；
+- 整个过滤输出没有 `Fatal signal` 或 `VerifyError` 行。这是“该缓冲窗口的过滤输出未见这两类文本”，不是完整 tombstone/系统稳定性证明。
+
+原始 logcat 是事后从设备环形缓冲区补取的，读取时间晚于目标事件，无历史过滤命令的 stdout 文件；对照同一 PID、设备包哈希、桥日志格式及探针 JSON 的 PID/哈希后归档。

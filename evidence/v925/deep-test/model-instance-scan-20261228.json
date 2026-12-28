@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-28",
+  "device": "MuMu 127.0.0.1:16384 Android 15 x86_64",
+  "pid": 53026,
+  "installed_apk_sha256": "47ebdefc4c7b1d0222c72b2d13d3ad6f7e6cd2a3c1e56b14f243cf3b6e81341a",
+  "probe": "Java.choose exact-class live instance counts after resolving classes and hooking KStreamInfo/KVideoVod constructors",
+  "observed": {
+    "instances": {
+      "KStreamInfo": 0,
+      "KVodInfo": 0,
+      "KVideoVod": 0,
+      "KQnGroup": 0,
+      "QnGroup": 0,
+      "PlayViewUniteReply": 2
+    },
+    "events": [
+      "RESOLVED com.bapis.bilibili.playershared.KStreamInfo ctors=3",
+      "CTOR_HOOKED com.bapis.bilibili.playershared.KStreamInfo",
+      "RESOLVED com.bapis.bilibili.playershared.KVodInfo ctors=2",
+      "RESOLVED com.bapis.bilibili.playershared.KVideoVod ctors=4",
+      "CTOR_HOOKED com.bapis.bilibili.playershared.KVideoVod",
+      "RESOLVED com.bapis.bilibili.playershared.KQnGroup ctors=2",
+      "RESOLVED com.bapis.bilibili.playershared.QnGroup ctors=1",
+      "RESOLVED com.bapis.bilibili.app.playerunite.v1.PlayViewUniteReply ctors=1"
+    ]
+  }
+}
